@@ -1,0 +1,362 @@
+# config
+
+
+# Bump the version and tag the release in the repo
+
+# Simplify the main loop by extracting request handling into a dedicated function
+
+# Support environment-specific overrides via separate config files
+
+# Implement a simple health check endpoint for the load balancer
+
+# Support both YAML and JSON config formats for flexibility
+
+# Clean up the test fixtures and move shared data to a single file
+
+# Support both YAML and JSON config formats for flexibility
+
+# Support passing secrets via a separate file for security
+
+# Clean up the formatting and run the linter on the changed files
+
+# Handle the case when the external service returns an empty list
+
+# Adjust the default concurrency limit based on load test results
+
+# Improve the CLI help text so it's clear how to use each option
+
+# Add validation for the config schema before applying settings
+
+# Support passing secrets via a separate file for security
+
+# Add integration test that covers the full flow from request to response
+
+# Implement a simple metrics endpoint for Prometheus scraping
+
+# Improve test coverage for the helpers module to above 90%
+
+# Add a comment explaining why we disable the linter on this line
+
+# Correct the comparison that was using the wrong operator
+
+# Correct the comparison that was using the wrong operator
+
+# Update the changelog with the fixes included in this release
+
+# Fix bug where the parser would hang on malformed input
+
+# Bump the version and tag the release in the repo
+
+# Correct typo in the error message shown when validation fails
+
+# Support loading config from multiple files with later overriding earlier
+
+# Remove the unused parameter that was left from an old refactor
+
+# Bump version to 1.2.0 and add changelog entry for the new features
+
+# Adjust the default concurrency limit based on load test results
+
+# Refactor utils to use a single source of truth for default values
+
+# Remove redundant check that was already covered by the validator
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Remove the feature flag now that the feature is fully rolled out
+
+# Support environment-specific overrides via separate config files
+
+# Clean up the commented-out code that was left from debugging
+
+# Improve the CLI help text so it's clear how to use each option
+
+# Adjust log level for noisy messages that were filling the logs
+
+# Adjust buffer size for the stream reader to reduce memory usage
+
+# Refactor the data layer to separate read and write paths
+
+# Refactor exports so the public API is clearer and easier to use
+
+# Fix incorrect type hint that was causing mypy to fail in CI
+
+# Clean up leftover code from the previous implementation
+
+# Refactor config loading into a separate module for better testability
+
+# Add a comment explaining why we disable the linter on this line
+
+# Bump the library version and pin the dependency in requirements
+
+# Correct the formula used for calculating the backoff delay
+
+# Handle the case when the config file exists but is not readable
+
+# Handle missing optional field in the response without raising
+
+# Correct the logic that determined whether to use cache or not
+
+# Remove the deprecated wrapper and use the library API directly
+
+# Handle the redirect response and follow it to get the final resource
+
+# Add a smoke test that runs in CI to catch obvious regressions
+
+# Implement a simple metrics endpoint for Prometheus scraping
+
+# Bump version to 1.2.0 and add changelog entry for the new features
+
+# Update the license file and add the new third-party notices
+
+# Handle the partial write case and retry the remaining bytes
+
+# Simplify the dependency injection so it's easier to mock in tests
+
+# Support optional config file path via env var for easier deployment
+
+# Clean up the deprecated alias and point callers to the new name
+
+# Support custom headers in the client for API key or auth tokens
+
+# Support config reload without restart via SIGHUP or file watch
+
+# Correct the logic that determined whether to use cache or not
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Add a comment explaining why we disable the linter on this line
+
+# Remove deprecated CLI flag and update docs to use the new option
+
+# Bump the CI image to use the latest stable runner version
+
+# Clean up the formatting and run the linter on the changed files
+
+# Improve the CLI help text so it's clear how to use each option
+
+# Improve error message when the required env var is not set
+
+# Handle the duplicate key case by merging the values instead of failing
+
+# Simplify the CLI by merging the two similar subcommands into one
+
+# Fix the test that was flaky due to reliance on system time
+
+# Adjust the default concurrency limit based on load test results
+
+# Adjust the queue size to prevent drops under burst traffic
+
+# Improve the CLI help text so it's clear how to use each option
+
+# Correct the comparison that was using the wrong operator
+
+# Add integration tests for the new export endpoint
+
+# Correct typo in the error message shown when validation fails
+
+# Fix the memory leak in the long-running worker process
+
+# Simplify the config merge logic so overrides are predictable
+
+# Improve the default config so it works out of the box for dev
+
+# Implement a simple health check endpoint for the load balancer
+
+# Add a unit test for the edge case when the list is empty
+
+# Remove obsolete workaround now that the upstream bug is fixed
+
+# Handle the case when the external service returns an empty list
+
+# Simplify the dependency injection so it's easier to mock in tests
+
+# Correct the logic that determined whether to use cache or not
+
+# Add a smoke test that runs in CI to catch obvious regressions
+
+# Fix the memory leak in the long-running worker process
+
+# Refactor error handling to use a custom exception hierarchy
+
+# Clean up the formatting and run the linter on the changed files
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Implement request ID propagation for better tracing across services
+
+# Refactor the data layer to separate read and write paths
+
+# Clean up the deprecated alias and point callers to the new name
+
+# Fix incorrect type hint that was causing mypy to fail in CI
+
+# Support config reload without restart via SIGHUP or file watch
+
+# Adjust log level for noisy messages that were filling the logs
+
+# Improve test coverage for the helpers module to above 90%
+
+# Bump the tool version and update the pre-commit hook config
+
+# Clean up unused imports and fix formatting to match the project style guide
+
+# Simplify the auth flow by using a single token source
+
+# Correct the comparison that was using the wrong operator
+
+# Update README with installation steps and environment variable documentation
+
+# Support environment-specific overrides via separate config files
+
+# Correct the docstring to match the actual behavior of the function
+
+# Fix race condition in the cache that could return stale data under load
+
+# Bump dependency to get the security fix for the reported CVE
+
+# Handle connection reset by the peer without crashing the worker
+
+# Simplify the CLI by merging the two similar subcommands into one
+
+# Refactor the data layer to separate read and write paths
+
+# Correct the timestamp format to use ISO 8601 for consistency
+
+# Clean up the formatting and run the linter on the changed files
+
+# Refactor the parser to use a proper state machine instead of regex
+
+# Refactor the parser to use a proper state machine instead of regex
+
+# Implement a simple metrics endpoint for Prometheus scraping
+
+# Correct the docstring to match the actual behavior of the function
+
+# Handle edge case when the response body is empty but status is 200
+
+# Adjust buffer size for the stream reader to reduce memory usage
+
+# Bump version to 1.2.0 and add changelog entry for the new features
+
+# Implement a simple health check endpoint for the load balancer
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Handle timeout gracefully and return a clear error to the caller
+
+# Handle the redirect response and follow it to get the final resource
+
+# Improve the setup script to check for required tools before running
+
+# Adjust timeout and retry settings based on production observations
+
+# Support optional config file path via env var for easier deployment
+
+# Simplify the dependency injection so it's easier to mock in tests
+
+# Simplify the config merge logic so overrides are predictable
+
+# Improve the CLI help text so it's clear how to use each option
+
+# Adjust buffer size for the stream reader to reduce memory usage
+
+# Bump version to 1.2.0 and add changelog entry for the new features
+
+# Implement a simple health check endpoint for the load balancer
+
+# Simplify the auth flow by using a single token source
+
+# Support optional config file path via env var for easier deployment
+
+# Clean up unused imports and fix formatting to match the project style guide
+
+# Adjust the pool size to match the actual concurrency we need
+
+# Support passing options through the config file as well as CLI
+
+# Refactor config loading into a separate module for better testability
+
+# Add a unit test for the edge case when the list is empty
+
+# Adjust log level for noisy messages that were filling the logs
+
+# Bump dependency to get the security fix for the reported CVE
+
+# Refactor the main entry point to make it easier to test
+
+# Fix incorrect type hint that was causing mypy to fail in CI
+
+# Remove the temporary debug endpoint before the release
+
+# Support environment-specific overrides via separate config files
+
+# Remove hardcoded credentials and move to env-based configuration
+
+# Correct the logic that determined whether to use cache or not
+
+# Remove deprecated CLI flag and update docs to use the new option
+
+# Add a comment explaining why we disable the linter on this line
+
+# Support environment-specific overrides via separate config files
+
+# Remove redundant check that was already covered by the validator
+
+# Simplify error messages so they are actionable for the end user
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Update the changelog with the fixes included in this release
+
+# Update the changelog with the fixes included in this release
+
+# Add integration test that covers the full flow from request to response
+
+# Correct the default so it matches what the documentation says
+
+# Support both relative and absolute paths for the config file
+
+# Improve the CLI help text so it's clear how to use each option
+
+# Adjust the queue size to prevent drops under burst traffic
+
+# Improve the CLI help text so it's clear how to use each option
+
+# Adjust the pool size to match the actual concurrency we need
+
+# Correct the default so it matches what the documentation says
+
+# Bump the tool version and update the pre-commit hook config
+
+# Update the API docs with the new query parameters and examples
+
+# Implement fallback to default value when config key is missing
+
+# Implement a small in-memory cache for the config to avoid re-reading
+
+# Update README with installation steps and environment variable documentation
+
+# Improve the error recovery when the database connection is lost
+
+# Fix issue where empty input was not validated before passing to the parser
+
+# Update README with installation steps and environment variable documentation
+
+# Simplify the main loop by extracting request handling into a dedicated function
+
+# Correct the default so it matches what the documentation says
+
+# Support passing options through the config file as well as CLI
+
+# Adjust the pool size to match the actual concurrency we need
+
+# Support both YAML and JSON config formats for flexibility
+
+# Fix race condition in the cache that could return stale data under load
+
+# Improve performance by caching the result of the expensive lookup
