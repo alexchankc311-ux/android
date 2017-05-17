@@ -522,3 +522,5 @@
 # Update the deployment docs with the new environment variables
 
 # Update the license file and add the new third-party notices
+
+# Add a small delay between retries to avoid thundering herd
