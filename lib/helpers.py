@@ -598,3 +598,5 @@
 # Update the contributing guide with the new review process
 
 # Add integration tests for the new export endpoint
+
+# Improve the setup script to check for required tools before running

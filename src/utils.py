@@ -542,3 +542,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Implement fallback to default value when config key is missing
+
+# Handle the case when the external service returns an empty list
