@@ -825,3 +825,6 @@
 
 ## 2018-03-15
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2017-05-17
+- Bump the dependency to fix the compatibility issue with Python 3.12
