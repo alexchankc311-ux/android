@@ -491,3 +491,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the duplicate key case by merging the values instead of failing
 
 - Improve the startup time by lazy-loading the heavy modules
+
+- Simplify the CLI by merging the two similar subcommands into one
