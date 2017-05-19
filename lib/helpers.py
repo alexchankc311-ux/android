@@ -602,3 +602,5 @@
 # Improve the setup script to check for required tools before running
 
 # Improve performance by caching the result of the expensive lookup
+
+# Remove deprecated CLI flag and update docs to use the new option
