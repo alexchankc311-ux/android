@@ -600,3 +600,5 @@
 # Add integration tests for the new export endpoint
 
 # Improve the setup script to check for required tools before running
+
+# Improve performance by caching the result of the expensive lookup

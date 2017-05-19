@@ -560,3 +560,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Bump the library version and pin the dependency in requirements
+
+# Clean up duplicate logic between the sync and async code paths
