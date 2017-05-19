@@ -585,3 +585,6 @@
 
 ## 2018-03-19
 - Adjust the pool size to match the actual concurrency we need
+
+## 2017-05-19
+- Simplify the dependency injection so it's easier to mock in tests

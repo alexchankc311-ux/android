@@ -489,3 +489,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the threshold so we only log when it's actually an issue
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Improve the startup time by lazy-loading the heavy modules
