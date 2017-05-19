@@ -398,3 +398,5 @@
 # Support environment-specific overrides via separate config files
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Simplify error messages so they are actionable for the end user
