@@ -493,3 +493,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the startup time by lazy-loading the heavy modules
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Remove hardcoded credentials and move to env-based configuration
