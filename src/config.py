@@ -610,3 +610,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Refactor exports so the public API is clearer and easier to use
