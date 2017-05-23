@@ -604,3 +604,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Handle the case when the external service returns an empty list

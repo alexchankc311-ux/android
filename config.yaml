@@ -528,3 +528,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Fix the encoding issue when reading config files with non-ASCII
