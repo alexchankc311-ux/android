@@ -374,3 +374,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Refactor the main entry point to make it easier to test
+
+# Implement fallback to default value when config key is missing
