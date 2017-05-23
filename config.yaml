@@ -362,3 +362,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Update README with installation steps and environment variable documentation
