@@ -376,3 +376,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Implement fallback to default value when config key is missing
+
+# Refactor config loading into a separate module for better testability
