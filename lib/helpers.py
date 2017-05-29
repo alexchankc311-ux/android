@@ -408,3 +408,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Remove obsolete workaround now that the upstream bug is fixed

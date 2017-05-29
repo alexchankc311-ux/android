@@ -428,3 +428,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Update documentation to reflect the new API and usage examples
+
+# Simplify the auth flow by using a single token source

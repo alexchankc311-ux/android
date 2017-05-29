@@ -400,3 +400,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Simplify error messages so they are actionable for the end user
+
+# Add a note in the README about the breaking change in 2.0
