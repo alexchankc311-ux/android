@@ -414,3 +414,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Support environment-specific overrides via separate config files
+
+# Bump the library version and pin the dependency in requirements
