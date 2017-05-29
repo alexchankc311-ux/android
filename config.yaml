@@ -370,3 +370,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Handle missing optional field in the response without raising
