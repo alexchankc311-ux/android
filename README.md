@@ -497,3 +497,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove hardcoded credentials and move to env-based configuration
 
 - Clean up duplicate logic between the sync and async code paths
+
+- Remove hardcoded credentials and move to env-based configuration

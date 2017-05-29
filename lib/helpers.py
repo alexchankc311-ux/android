@@ -410,3 +410,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Adjust the batch size to reduce memory usage on large inputs
