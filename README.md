@@ -499,3 +499,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up duplicate logic between the sync and async code paths
 
 - Remove hardcoded credentials and move to env-based configuration
+
+- Update the deployment docs with the new environment variables
