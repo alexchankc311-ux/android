@@ -501,3 +501,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove hardcoded credentials and move to env-based configuration
 
 - Update the deployment docs with the new environment variables
+
+- Fix the off-by-one error in the date range iterator
