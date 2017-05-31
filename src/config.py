@@ -432,3 +432,5 @@
 # Simplify the auth flow by using a single token source
 
 # Support both relative and absolute paths for the config file
+
+# Add validation for the config schema before applying settings

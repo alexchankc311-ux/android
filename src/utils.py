@@ -402,3 +402,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Add a note in the README about the breaking change in 2.0
+
+# Refactor the data layer to separate read and write paths
