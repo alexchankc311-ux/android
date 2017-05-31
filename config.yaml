@@ -372,3 +372,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Handle missing optional field in the response without raising
+
+# Update README with installation steps and environment variable documentation

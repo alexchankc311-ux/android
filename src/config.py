@@ -430,3 +430,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Simplify the auth flow by using a single token source
+
+# Support both relative and absolute paths for the config file
