@@ -608,3 +608,5 @@
 # Handle the case when the external service returns an empty list
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Clean up the formatting and run the linter on the changed files
