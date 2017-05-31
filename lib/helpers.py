@@ -610,3 +610,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Clean up the formatting and run the linter on the changed files
+
+# Simplify the CLI by merging the two similar subcommands into one

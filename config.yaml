@@ -530,3 +530,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Clean up duplicate logic between the sync and async code paths
