@@ -606,3 +606,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Handle the case when the external service returns an empty list
+
+# Fix incorrect type hint that was causing mypy to fail in CI

@@ -548,3 +548,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Support environment-specific overrides via separate config files
+
+# Add a unit test for the edge case when the list is empty
