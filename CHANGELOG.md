@@ -828,3 +828,6 @@
 
 ## 2017-05-17
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2017-05-31
+- Adjust the batch size to reduce memory usage on large inputs
