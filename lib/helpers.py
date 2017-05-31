@@ -416,3 +416,5 @@
 # Support environment-specific overrides via separate config files
 
 # Bump the library version and pin the dependency in requirements
+
+# Refactor the client to use async context manager for the session

@@ -503,3 +503,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the deployment docs with the new environment variables
 
 - Fix the off-by-one error in the date range iterator
+
+- Add a small delay between retries to avoid thundering herd
