@@ -550,3 +550,5 @@
 # Support environment-specific overrides via separate config files
 
 # Add a unit test for the edge case when the list is empty
+
+# Fix the ordering of middleware so auth runs before the handler
