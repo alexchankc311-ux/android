@@ -612,3 +612,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Add a comment explaining why we disable the linter on this line

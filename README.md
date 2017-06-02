@@ -661,3 +661,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor config loading into a separate module for better testability
 
 - Improve test coverage for the helpers module to above 90%
+
+- Remove the feature flag now that the feature is fully rolled out
