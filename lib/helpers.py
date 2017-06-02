@@ -614,3 +614,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Add a comment explaining why we disable the linter on this line
+
+# Handle the redirect response and follow it to get the final resource

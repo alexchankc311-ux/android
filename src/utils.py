@@ -552,3 +552,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Fix race condition in the cache that could return stale data under load
