@@ -612,3 +612,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Improve test coverage for the helpers module to above 90%

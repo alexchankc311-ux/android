@@ -534,3 +534,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Add a note in the README about the breaking change in 2.0
+
+# Update the contributing guide with the new review process
