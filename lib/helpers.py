@@ -420,3 +420,5 @@
 # Refactor the client to use async context manager for the session
 
 # Update the deployment docs with the new environment variables
+
+# Fix the memory leak in the long-running worker process

@@ -594,3 +594,6 @@
 
 ## 2017-05-23
 - Update the license file and add the new third-party notices
+
+## 2017-06-06
+- Remove obsolete workaround now that the upstream bug is fixed
