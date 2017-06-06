@@ -831,3 +831,6 @@
 
 ## 2017-05-31
 - Adjust the batch size to reduce memory usage on large inputs
+
+## 2017-06-06
+- Adjust the pool size to match the actual concurrency we need
