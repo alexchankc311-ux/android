@@ -663,3 +663,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve test coverage for the helpers module to above 90%
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Fix issue where empty input was not validated before passing to the parser

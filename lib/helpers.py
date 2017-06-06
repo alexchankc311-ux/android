@@ -616,3 +616,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Handle the redirect response and follow it to get the final resource
+
+# Adjust buffer size for the stream reader to reduce memory usage
