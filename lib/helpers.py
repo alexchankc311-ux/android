@@ -618,3 +618,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Fix incorrect type hint that was causing mypy to fail in CI

@@ -665,3 +665,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the feature flag now that the feature is fully rolled out
 
 - Fix issue where empty input was not validated before passing to the parser
+
+- Improve the CLI help text so it's clear how to use each option
