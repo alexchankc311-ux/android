@@ -507,3 +507,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add a small delay between retries to avoid thundering herd
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Adjust the default concurrency limit based on load test results
