@@ -556,3 +556,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Remove deprecated CLI flag and update docs to use the new option
