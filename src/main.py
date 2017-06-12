@@ -570,3 +570,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Handle the case when the config file exists but is not readable
