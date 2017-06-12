@@ -620,3 +620,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
