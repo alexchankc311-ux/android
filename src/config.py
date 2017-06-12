@@ -620,3 +620,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Implement a simple metrics endpoint for Prometheus scraping

@@ -834,3 +834,6 @@
 
 ## 2017-06-06
 - Adjust the pool size to match the actual concurrency we need
+
+## 2017-06-12
+- Implement proper backoff with jitter for the retry logic
