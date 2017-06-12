@@ -667,3 +667,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix issue where empty input was not validated before passing to the parser
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Improve performance by caching the result of the expensive lookup

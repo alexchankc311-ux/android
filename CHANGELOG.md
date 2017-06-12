@@ -837,3 +837,6 @@
 
 ## 2017-06-12
 - Implement proper backoff with jitter for the retry logic
+
+## 2017-06-12
+- Simplify the validation flow by reusing the same schema
