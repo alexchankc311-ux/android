@@ -622,3 +622,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Simplify the config merge logic so overrides are predictable

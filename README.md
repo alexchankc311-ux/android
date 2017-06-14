@@ -671,3 +671,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve performance by caching the result of the expensive lookup
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Simplify the validation flow by reusing the same schema
