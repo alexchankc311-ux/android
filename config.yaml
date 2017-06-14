@@ -542,3 +542,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Support environment-specific overrides via separate config files
+
+# Fix incorrect type hint that was causing mypy to fail in CI
