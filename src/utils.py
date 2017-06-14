@@ -408,3 +408,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Support passing options through the config file as well as CLI

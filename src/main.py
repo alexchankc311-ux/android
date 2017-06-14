@@ -378,3 +378,5 @@
 # Implement fallback to default value when config key is missing
 
 # Refactor config loading into a separate module for better testability
+
+# Add a note in the README about the breaking change in 2.0

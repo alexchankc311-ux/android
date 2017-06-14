@@ -422,3 +422,5 @@
 # Update the deployment docs with the new environment variables
 
 # Fix the memory leak in the long-running worker process
+
+# Handle timeout gracefully and return a clear error to the caller
