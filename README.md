@@ -673,3 +673,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust default timeout value to prevent premature connection drops
 
 - Simplify the validation flow by reusing the same schema
+
+- Fix the encoding issue when reading config files with non-ASCII
