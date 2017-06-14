@@ -410,3 +410,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Support passing options through the config file as well as CLI
+
+# Support config reload without restart via SIGHUP or file watch

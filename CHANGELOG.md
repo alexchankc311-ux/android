@@ -597,3 +597,6 @@
 
 ## 2017-06-06
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2017-06-14
+- Fix issue where empty input was not validated before passing to the parser
