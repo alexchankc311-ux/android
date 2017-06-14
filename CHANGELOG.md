@@ -840,3 +840,6 @@
 
 ## 2017-06-12
 - Simplify the validation flow by reusing the same schema
+
+## 2017-06-14
+- Refactor utils to use a single source of truth for default values
