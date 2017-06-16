@@ -677,3 +677,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the encoding issue when reading config files with non-ASCII
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Update the contributing guide with the new review process
