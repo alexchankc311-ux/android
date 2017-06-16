@@ -626,3 +626,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Support passing options through the config file as well as CLI
+
+# Implement a small in-memory cache for the config to avoid re-reading

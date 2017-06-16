@@ -843,3 +843,6 @@
 
 ## 2017-06-14
 - Refactor utils to use a single source of truth for default values
+
+## 2017-06-16
+- Improve the error recovery when the database connection is lost
