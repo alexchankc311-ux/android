@@ -511,3 +511,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the default concurrency limit based on load test results
 
 - Clean up leftover code from the previous implementation
+
+- Adjust the batch size to reduce memory usage on large inputs
