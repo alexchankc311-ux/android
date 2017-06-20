@@ -424,3 +424,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Implement a small in-memory cache for the config to avoid re-reading

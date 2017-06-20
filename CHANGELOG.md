@@ -606,3 +606,6 @@
 
 ## 2017-06-20
 - Bump the version and tag the release in the repo
+
+## 2017-06-20
+- Improve the default config so it works out of the box for dev
