@@ -603,3 +603,6 @@
 
 ## 2017-06-18
 - Support environment-specific overrides via separate config files
+
+## 2017-06-20
+- Bump the version and tag the release in the repo
