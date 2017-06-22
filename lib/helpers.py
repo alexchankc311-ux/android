@@ -426,3 +426,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Refactor config loading into a separate module for better testability

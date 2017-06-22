@@ -380,3 +380,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Add a note in the README about the breaking change in 2.0
+
+# Clean up the commented-out code that was left from debugging

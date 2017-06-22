@@ -515,3 +515,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Add a small delay between retries to avoid thundering herd
+
+- Add integration tests for the new export endpoint
