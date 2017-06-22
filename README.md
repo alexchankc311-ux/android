@@ -513,3 +513,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up leftover code from the previous implementation
 
 - Adjust the batch size to reduce memory usage on large inputs
+
+- Add a small delay between retries to avoid thundering herd
