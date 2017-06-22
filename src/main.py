@@ -574,3 +574,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Add integration tests for the new export endpoint
+
+# Fix race condition in the cache that could return stale data under load
