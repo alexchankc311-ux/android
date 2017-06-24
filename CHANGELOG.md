@@ -846,3 +846,6 @@
 
 ## 2017-06-16
 - Improve the error recovery when the database connection is lost
+
+## 2017-06-24
+- Correct the default value for the feature flag in production
