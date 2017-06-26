@@ -554,3 +554,5 @@
 # Support passing secrets via a separate file for security
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Update the license file and add the new third-party notices

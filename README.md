@@ -681,3 +681,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the contributing guide with the new review process
 
 - Handle the partial write case and retry the remaining bytes
+
+- Improve the setup script to check for required tools before running

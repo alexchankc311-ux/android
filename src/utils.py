@@ -560,3 +560,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Correct the docstring to match the actual behavior of the function
+
+# Bump the CI image to use the latest stable runner version
