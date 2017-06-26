@@ -609,3 +609,6 @@
 
 ## 2017-06-20
 - Improve the default config so it works out of the box for dev
+
+## 2017-06-26
+- Bump minimum Python version to 3.10 and update type hints accordingly
