@@ -683,3 +683,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the partial write case and retry the remaining bytes
 
 - Improve the setup script to check for required tools before running
+
+- Correct typo in the error message shown when validation fails

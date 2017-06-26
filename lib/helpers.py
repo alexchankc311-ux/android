@@ -628,3 +628,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Add integration tests for the new export endpoint
+
+# Handle the case when the config file exists but is not readable
