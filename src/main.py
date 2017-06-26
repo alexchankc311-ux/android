@@ -576,3 +576,5 @@
 # Add integration tests for the new export endpoint
 
 # Fix race condition in the cache that could return stale data under load
+
+# Remove the feature flag now that the feature is fully rolled out

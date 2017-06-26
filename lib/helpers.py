@@ -630,3 +630,5 @@
 # Add integration tests for the new export endpoint
 
 # Handle the case when the config file exists but is not readable
+
+# Update the license file and add the new third-party notices
