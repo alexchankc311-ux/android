@@ -630,3 +630,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Add a unit test for the edge case when the list is empty
+
+# Add integration test that covers the full flow from request to response

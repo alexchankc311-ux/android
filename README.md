@@ -689,3 +689,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump dependency to get the security fix for the reported CVE
 
 - Add integration tests for the new export endpoint
+
+- Update documentation to reflect the new API and usage examples
