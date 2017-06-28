@@ -687,3 +687,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct typo in the error message shown when validation fails
 
 - Bump dependency to get the security fix for the reported CVE
+
+- Add integration tests for the new export endpoint
