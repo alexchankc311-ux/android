@@ -691,3 +691,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add integration tests for the new export endpoint
 
 - Update documentation to reflect the new API and usage examples
+
+- Remove the experimental feature that didn't make it into the release

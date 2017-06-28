@@ -636,3 +636,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Update the deployment docs with the new environment variables
+
+# Handle missing optional field in the response without raising

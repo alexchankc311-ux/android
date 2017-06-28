@@ -586,3 +586,5 @@
 # Add validation for the config schema before applying settings
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Clean up the TODO comments that were already addressed
