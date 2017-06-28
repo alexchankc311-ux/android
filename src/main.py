@@ -382,3 +382,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Clean up the commented-out code that was left from debugging
+
+# Bump dependency to get the security fix for the reported CVE
