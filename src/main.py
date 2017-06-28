@@ -582,3 +582,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Add validation for the config schema before applying settings
