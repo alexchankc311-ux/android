@@ -562,3 +562,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Bump the CI image to use the latest stable runner version
+
+# Handle the case when the external service returns an empty list
