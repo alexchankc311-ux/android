@@ -578,3 +578,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Simplify the config validation by using a declarative schema

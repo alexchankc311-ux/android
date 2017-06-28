@@ -632,3 +632,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Update the license file and add the new third-party notices
+
+# Bump dependency to get the security fix for the reported CVE
