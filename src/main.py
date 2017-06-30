@@ -588,3 +588,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Clean up the TODO comments that were already addressed
+
+# Refactor the client to use async context manager for the session
