@@ -615,3 +615,6 @@
 
 ## 2017-06-30
 - Handle edge case when the response body is empty but status is 200
+
+## 2017-06-30
+- Bump the dependency to fix the compatibility issue with Python 3.12

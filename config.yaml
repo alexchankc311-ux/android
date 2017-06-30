@@ -380,3 +380,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Clean up the commented-out code that was left from debugging
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
