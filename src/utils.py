@@ -414,3 +414,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Improve the default config so it works out of the box for dev
+
+# Handle edge case when the response body is empty but status is 200
