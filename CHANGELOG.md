@@ -612,3 +612,6 @@
 
 ## 2017-06-26
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2017-06-30
+- Handle edge case when the response body is empty but status is 200

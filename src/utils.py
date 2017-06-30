@@ -412,3 +412,5 @@
 # Support passing options through the config file as well as CLI
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Improve the default config so it works out of the box for dev

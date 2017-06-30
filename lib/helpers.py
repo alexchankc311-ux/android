@@ -428,3 +428,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Refactor config loading into a separate module for better testability
+
+# Improve the setup script to check for required tools before running
