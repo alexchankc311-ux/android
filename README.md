@@ -695,3 +695,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the experimental feature that didn't make it into the release
 
 - Correct the comparison that was using the wrong operator
+
+- Bump the Docker base image to get the latest security patches
