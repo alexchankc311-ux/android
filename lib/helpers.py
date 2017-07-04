@@ -430,3 +430,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Improve the setup script to check for required tools before running
+
+# Support both relative and absolute paths for the config file
