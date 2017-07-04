@@ -386,3 +386,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Correct the docstring to match the actual behavior of the function
+
+# Improve the default config so it works out of the box for dev

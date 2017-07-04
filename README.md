@@ -521,3 +521,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the deprecated wrapper and use the library API directly
 
 - Implement a small in-memory cache for the config to avoid re-reading
+
+- Update dependencies and resolve compatibility warning from pytest
