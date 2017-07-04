@@ -632,3 +632,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Add integration test that covers the full flow from request to response
+
+# Refactor the main entry point to make it easier to test

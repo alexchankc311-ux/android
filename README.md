@@ -693,3 +693,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update documentation to reflect the new API and usage examples
 
 - Remove the experimental feature that didn't make it into the release
+
+- Correct the comparison that was using the wrong operator
