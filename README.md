@@ -519,3 +519,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add integration tests for the new export endpoint
 
 - Remove the deprecated wrapper and use the library API directly
+
+- Implement a small in-memory cache for the config to avoid re-reading

@@ -438,3 +438,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Refactor config loading into a separate module for better testability
+
+# Correct the default path used when no config file is specified
