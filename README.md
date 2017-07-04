@@ -523,3 +523,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a small in-memory cache for the config to avoid re-reading
 
 - Update dependencies and resolve compatibility warning from pytest
+
+- Adjust the default concurrency limit based on load test results
