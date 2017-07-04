@@ -621,3 +621,6 @@
 
 ## 2017-07-04
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2017-07-04
+- Correct the logic that determined whether to use cache or not
