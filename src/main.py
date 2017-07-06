@@ -392,3 +392,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Update the example config with all available options and comments
