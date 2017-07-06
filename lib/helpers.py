@@ -642,3 +642,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Simplify error messages so they are actionable for the end user
+
+# Improve the CLI help text so it's clear how to use each option
