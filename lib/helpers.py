@@ -436,3 +436,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Support passing secrets via a separate file for security

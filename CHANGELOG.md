@@ -624,3 +624,6 @@
 
 ## 2017-07-04
 - Correct the logic that determined whether to use cache or not
+
+## 2017-07-06
+- Support optional config file path via env var for easier deployment

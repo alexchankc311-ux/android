@@ -444,3 +444,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Fix race condition in the cache that could return stale data under load
+
+# Improve performance by caching the result of the expensive lookup
