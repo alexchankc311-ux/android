@@ -849,3 +849,6 @@
 
 ## 2017-06-24
 - Correct the default value for the feature flag in production
+
+## 2017-07-06
+- Add proper error handling for invalid config so the app doesn't crash on startup

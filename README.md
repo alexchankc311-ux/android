@@ -697,3 +697,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the comparison that was using the wrong operator
 
 - Bump the Docker base image to get the latest security patches
+
+- Bump minimum Python version to 3.10 and update type hints accordingly
