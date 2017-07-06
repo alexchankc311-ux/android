@@ -640,3 +640,5 @@
 # Handle missing optional field in the response without raising
 
 # Implement request ID propagation for better tracing across services
+
+# Simplify error messages so they are actionable for the end user
