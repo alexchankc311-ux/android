@@ -390,3 +390,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Simplify the CLI by merging the two similar subcommands into one
