@@ -382,3 +382,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Simplify the CLI by merging the two similar subcommands into one
