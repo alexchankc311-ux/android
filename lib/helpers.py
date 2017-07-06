@@ -434,3 +434,5 @@
 # Support both relative and absolute paths for the config file
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Remove the feature flag now that the feature is fully rolled out
