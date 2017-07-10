@@ -855,3 +855,6 @@
 
 ## 2017-07-10
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2017-07-10
+- Update the deployment docs with the new environment variables

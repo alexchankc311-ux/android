@@ -566,3 +566,5 @@
 # Handle the case when the external service returns an empty list
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Clean up unused imports and fix formatting to match the project style guide
