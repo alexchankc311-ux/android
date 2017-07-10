@@ -396,3 +396,5 @@
 # Update the example config with all available options and comments
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Add a unit test for the edge case when the list is empty

@@ -627,3 +627,6 @@
 
 ## 2017-07-06
 - Support optional config file path via env var for easier deployment
+
+## 2017-07-10
+- Update the API docs with the new query parameters and examples
