@@ -638,3 +638,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Adjust timeout and retry settings based on production observations
+
+# Support config reload without restart via SIGHUP or file watch
