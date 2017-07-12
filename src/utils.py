@@ -570,3 +570,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Adjust the default concurrency limit based on load test results
+
+# Fix the memory leak in the long-running worker process

@@ -646,3 +646,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Support environment-specific overrides via separate config files
+
+# Clean up unused imports and fix formatting to match the project style guide
