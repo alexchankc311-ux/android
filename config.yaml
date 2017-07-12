@@ -562,3 +562,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Adjust timeout and retry settings based on production observations
+
+# Bump the dependency to fix the compatibility issue with Python 3.12

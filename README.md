@@ -699,3 +699,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the Docker base image to get the latest security patches
 
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+- Improve the setup script to check for required tools before running
