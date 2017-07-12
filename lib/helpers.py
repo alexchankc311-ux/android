@@ -648,3 +648,5 @@
 # Support environment-specific overrides via separate config files
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Update the license file and add the new third-party notices
