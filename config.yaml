@@ -564,3 +564,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Bump dependency to get the security fix for the reported CVE
