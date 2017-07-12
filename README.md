@@ -701,3 +701,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump minimum Python version to 3.10 and update type hints accordingly
 
 - Improve the setup script to check for required tools before running
+
+- Update documentation to reflect the new API and usage examples
