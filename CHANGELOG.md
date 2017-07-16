@@ -633,3 +633,6 @@
 
 ## 2017-07-16
 - Add integration tests for the new export endpoint
+
+## 2017-07-16
+- Refactor the main entry point to make it easier to test
