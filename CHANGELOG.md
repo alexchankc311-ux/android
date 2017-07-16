@@ -630,3 +630,6 @@
 
 ## 2017-07-10
 - Update the API docs with the new query parameters and examples
+
+## 2017-07-16
+- Add integration tests for the new export endpoint

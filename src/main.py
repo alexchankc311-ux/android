@@ -398,3 +398,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Add a unit test for the edge case when the list is empty
+
+# Remove deprecated CLI flag and update docs to use the new option
