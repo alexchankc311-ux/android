@@ -592,3 +592,5 @@
 # Refactor the client to use async context manager for the session
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Adjust default timeout value to prevent premature connection drops
