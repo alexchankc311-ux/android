@@ -594,3 +594,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Handle timeout gracefully and return a clear error to the caller

@@ -650,3 +650,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Update the license file and add the new third-party notices
+
+# Update documentation to reflect the new API and usage examples
