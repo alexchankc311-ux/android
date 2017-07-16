@@ -566,3 +566,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Adjust the queue size to prevent drops under burst traffic

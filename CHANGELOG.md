@@ -858,3 +858,6 @@
 
 ## 2017-07-10
 - Update the deployment docs with the new environment variables
+
+## 2017-07-16
+- Bump minimum Python version to 3.10 and update type hints accordingly
