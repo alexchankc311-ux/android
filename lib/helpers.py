@@ -442,3 +442,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Clean up the formatting and run the linter on the changed files
+
+# Improve the startup time by lazy-loading the heavy modules
