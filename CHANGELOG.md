@@ -636,3 +636,6 @@
 
 ## 2017-07-16
 - Refactor the main entry point to make it easier to test
+
+## 2017-07-18
+- Improve the error recovery when the database connection is lost
