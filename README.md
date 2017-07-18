@@ -527,3 +527,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the default concurrency limit based on load test results
 
 - Refactor utils to use a single source of truth for default values
+
+- Update the example config with all available options and comments
