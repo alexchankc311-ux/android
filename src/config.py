@@ -644,3 +644,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Update the changelog with the fixes included in this release
+
+# Improve test coverage for the helpers module to above 90%
