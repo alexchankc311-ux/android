@@ -703,3 +703,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the setup script to check for required tools before running
 
 - Update documentation to reflect the new API and usage examples
+
+- Fix bug where the parser would hang on malformed input
