@@ -578,3 +578,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Improve error message when the required env var is not set

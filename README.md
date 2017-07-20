@@ -705,3 +705,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update documentation to reflect the new API and usage examples
 
 - Fix bug where the parser would hang on malformed input
+
+- Support config reload without restart via SIGHUP or file watch
