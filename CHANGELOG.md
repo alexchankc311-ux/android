@@ -861,3 +861,6 @@
 
 ## 2017-07-16
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2017-07-20
+- Improve the CLI help text so it's clear how to use each option

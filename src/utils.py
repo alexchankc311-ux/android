@@ -576,3 +576,5 @@
 # Support passing options through the config file as well as CLI
 
 # Correct the docstring to match the actual behavior of the function
+
+# Clean up duplicate logic between the sync and async code paths
