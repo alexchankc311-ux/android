@@ -529,3 +529,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor utils to use a single source of truth for default values
 
 - Update the example config with all available options and comments
+
+- Improve the startup time by lazy-loading the heavy modules
