@@ -867,3 +867,6 @@
 
 ## 2017-07-24
 - Bump dependency to get the security fix for the reported CVE
+
+## 2017-07-24
+- Bump the version and tag the release in the repo

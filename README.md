@@ -713,3 +713,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update documentation to reflect the new API and usage examples
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Support optional config file path via env var for easier deployment
