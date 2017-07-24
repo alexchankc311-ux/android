@@ -709,3 +709,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support config reload without restart via SIGHUP or file watch
 
 - Support passing secrets via a separate file for security
+
+- Update documentation to reflect the new API and usage examples
