@@ -864,3 +864,6 @@
 
 ## 2017-07-20
 - Improve the CLI help text so it's clear how to use each option
+
+## 2017-07-24
+- Bump dependency to get the security fix for the reported CVE
