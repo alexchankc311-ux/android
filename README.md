@@ -707,3 +707,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix bug where the parser would hang on malformed input
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Support passing secrets via a separate file for security
