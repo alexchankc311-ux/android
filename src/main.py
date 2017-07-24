@@ -404,3 +404,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Simplify the config validation by using a declarative schema

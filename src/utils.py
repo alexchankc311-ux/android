@@ -426,3 +426,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Remove redundant check that was already covered by the validator

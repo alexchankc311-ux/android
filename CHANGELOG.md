@@ -639,3 +639,6 @@
 
 ## 2017-07-18
 - Improve the error recovery when the database connection is lost
+
+## 2017-07-24
+- Support optional config file path via env var for easier deployment
