@@ -870,3 +870,6 @@
 
 ## 2017-07-24
 - Bump the version and tag the release in the repo
+
+## 2017-07-26
+- Clean up unused imports and fix formatting to match the project style guide
