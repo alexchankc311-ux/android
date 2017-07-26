@@ -642,3 +642,6 @@
 
 ## 2017-07-24
 - Support optional config file path via env var for easier deployment
+
+## 2017-07-26
+- Fix incorrect type hint that was causing mypy to fail in CI
