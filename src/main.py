@@ -408,3 +408,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Update the deployment docs with the new environment variables
+
+# Bump the CI image to use the latest stable runner version
