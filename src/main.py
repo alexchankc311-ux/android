@@ -598,3 +598,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Implement a simple metrics endpoint for Prometheus scraping

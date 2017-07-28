@@ -873,3 +873,6 @@
 
 ## 2017-07-26
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2017-07-28
+- Simplify the dependency injection so it's easier to mock in tests
