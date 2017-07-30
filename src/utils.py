@@ -582,3 +582,5 @@
 # Improve error message when the required env var is not set
 
 # Correct the formula used for calculating the backoff delay
+
+# Simplify the main loop by extracting request handling into a dedicated function
