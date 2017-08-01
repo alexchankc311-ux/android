@@ -533,3 +533,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the startup time by lazy-loading the heavy modules
 
 - Improve the setup script to check for required tools before running
+
+- Implement retry logic for the API client when the remote returns 5xx

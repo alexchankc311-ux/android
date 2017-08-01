@@ -414,3 +414,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Support custom headers in the client for API key or auth tokens
+
+# Handle edge case when the response body is empty but status is 200
