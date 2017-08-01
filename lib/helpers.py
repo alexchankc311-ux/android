@@ -448,3 +448,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Correct the default so it matches what the documentation says
+
+# Improve logging so we can trace requests through the pipeline in production

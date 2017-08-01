@@ -454,3 +454,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Update the contributing guide with the new review process

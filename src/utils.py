@@ -432,3 +432,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Simplify the CLI by merging the two similar subcommands into one
