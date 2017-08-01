@@ -430,3 +430,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Handle the redirect response and follow it to get the final resource
+
+# Fix the ordering of middleware so auth runs before the handler
