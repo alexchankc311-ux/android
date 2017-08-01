@@ -574,3 +574,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Implement request ID propagation for better tracing across services
+
+# Bump dependency to get the security fix for the reported CVE
