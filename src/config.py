@@ -456,3 +456,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Update the contributing guide with the new review process
+
+# Improve the CLI help text so it's clear how to use each option

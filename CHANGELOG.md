@@ -645,3 +645,6 @@
 
 ## 2017-07-26
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+## 2017-08-03
+- Handle the duplicate key case by merging the values instead of failing
