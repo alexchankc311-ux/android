@@ -715,3 +715,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Support optional config file path via env var for easier deployment
+
+- Correct the default path used when no config file is specified
