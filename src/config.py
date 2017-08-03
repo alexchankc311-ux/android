@@ -458,3 +458,5 @@
 # Update the contributing guide with the new review process
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Remove hardcoded credentials and move to env-based configuration
