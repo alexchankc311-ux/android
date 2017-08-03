@@ -450,3 +450,5 @@
 # Correct the default so it matches what the documentation says
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Support loading config from multiple files with later overriding earlier

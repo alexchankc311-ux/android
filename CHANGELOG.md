@@ -648,3 +648,6 @@
 
 ## 2017-08-03
 - Handle the duplicate key case by merging the values instead of failing
+
+## 2017-08-03
+- Refactor exports so the public API is clearer and easier to use
