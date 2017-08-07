@@ -652,3 +652,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Add a comment explaining why we disable the linter on this line
