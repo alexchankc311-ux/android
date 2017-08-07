@@ -539,3 +539,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the changelog with the fixes included in this release
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Adjust the batch size to reduce memory usage on large inputs

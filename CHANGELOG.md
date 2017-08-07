@@ -654,3 +654,6 @@
 
 ## 2017-08-07
 - Correct the formula used for calculating the backoff delay
+
+## 2017-08-07
+- Bump the dependency to fix the compatibility issue with Python 3.12
