@@ -719,3 +719,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the default path used when no config file is specified
 
 - Support loading config from multiple files with later overriding earlier
+
+- Bump the tool version and update the pre-commit hook config
