@@ -876,3 +876,6 @@
 
 ## 2017-07-28
 - Simplify the dependency injection so it's easier to mock in tests
+
+## 2017-08-07
+- Support environment-specific overrides via separate config files
