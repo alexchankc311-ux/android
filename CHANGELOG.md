@@ -651,3 +651,6 @@
 
 ## 2017-08-03
 - Refactor exports so the public API is clearer and easier to use
+
+## 2017-08-07
+- Correct the formula used for calculating the backoff delay

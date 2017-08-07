@@ -537,3 +537,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Update the changelog with the fixes included in this release
+
+- Improve the CLI help text so it's clear how to use each option
