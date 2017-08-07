@@ -654,3 +654,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Add a comment explaining why we disable the linter on this line
+
+# Correct the formula used for calculating the backoff delay

@@ -717,3 +717,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support optional config file path via env var for easier deployment
 
 - Correct the default path used when no config file is specified
+
+- Support loading config from multiple files with later overriding earlier
