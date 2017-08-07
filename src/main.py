@@ -600,3 +600,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Clean up the formatting and run the linter on the changed files

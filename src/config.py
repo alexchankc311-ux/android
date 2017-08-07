@@ -658,3 +658,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Clean up leftover code from the previous implementation

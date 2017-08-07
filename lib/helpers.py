@@ -660,3 +660,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Support passing secrets via a separate file for security
