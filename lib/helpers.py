@@ -452,3 +452,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Support loading config from multiple files with later overriding earlier
+
+# Support both YAML and JSON config formats for flexibility

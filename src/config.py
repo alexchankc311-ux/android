@@ -460,3 +460,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Clean up the commented-out code that was left from debugging
