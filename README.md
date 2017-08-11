@@ -723,3 +723,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the tool version and update the pre-commit hook config
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Add a note in the README about the breaking change in 2.0

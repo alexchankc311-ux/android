@@ -588,3 +588,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Correct the comparison that was using the wrong operator
+
+# Refactor the client to use async context manager for the session
