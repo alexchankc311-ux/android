@@ -543,3 +543,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the batch size to reduce memory usage on large inputs
 
 - Adjust the default concurrency limit based on load test results
+
+- Adjust timeout and retry settings based on production observations
