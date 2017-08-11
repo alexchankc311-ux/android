@@ -436,3 +436,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Improve the default config so it works out of the box for dev
+
+# Simplify error messages so they are actionable for the end user

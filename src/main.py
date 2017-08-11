@@ -416,3 +416,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Handle edge case when the response body is empty but status is 200
+
+# Handle the case when the external service returns an empty list
