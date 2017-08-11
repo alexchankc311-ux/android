@@ -582,3 +582,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Refactor config loading into a separate module for better testability

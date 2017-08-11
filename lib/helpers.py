@@ -662,3 +662,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Support passing secrets via a separate file for security
+
+# Refactor error handling to use a custom exception hierarchy
