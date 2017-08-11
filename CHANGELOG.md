@@ -882,3 +882,6 @@
 
 ## 2017-08-11
 - Bump the CI image to use the latest stable runner version
+
+## 2017-08-11
+- Simplify the dependency injection so it's easier to mock in tests
