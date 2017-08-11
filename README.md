@@ -541,3 +541,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the CLI help text so it's clear how to use each option
 
 - Adjust the batch size to reduce memory usage on large inputs
+
+- Adjust the default concurrency limit based on load test results
