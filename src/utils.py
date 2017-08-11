@@ -438,3 +438,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Simplify error messages so they are actionable for the end user
+
+# Bump the version and tag the release in the repo

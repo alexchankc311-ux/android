@@ -458,3 +458,5 @@
 # Update the license file and add the new third-party notices
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Handle edge case when the response body is empty but status is 200
