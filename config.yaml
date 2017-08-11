@@ -388,3 +388,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Update the contributing guide with the new review process
