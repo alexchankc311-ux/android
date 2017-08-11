@@ -879,3 +879,6 @@
 
 ## 2017-08-07
 - Support environment-specific overrides via separate config files
+
+## 2017-08-11
+- Bump the CI image to use the latest stable runner version
