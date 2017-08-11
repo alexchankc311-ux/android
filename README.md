@@ -721,3 +721,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support loading config from multiple files with later overriding earlier
 
 - Bump the tool version and update the pre-commit hook config
+
+- Remove the feature flag now that the feature is fully rolled out
