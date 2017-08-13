@@ -885,3 +885,6 @@
 
 ## 2017-08-11
 - Simplify the dependency injection so it's easier to mock in tests
+
+## 2017-08-13
+- Update the example config with all available options and comments
