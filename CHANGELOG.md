@@ -891,3 +891,6 @@
 
 ## 2017-08-15
 - Bump the library version and pin the dependency in requirements
+
+## 2017-08-15
+- Handle the partial write case and retry the remaining bytes

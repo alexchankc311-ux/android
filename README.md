@@ -727,3 +727,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add a note in the README about the breaking change in 2.0
 
 - Support environment-specific overrides via separate config files
+
+- Clean up unused imports and fix formatting to match the project style guide
