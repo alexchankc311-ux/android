@@ -660,3 +660,6 @@
 
 ## 2017-08-15
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2017-08-15
+- Support passing secrets via a separate file for security
