@@ -888,3 +888,6 @@
 
 ## 2017-08-13
 - Update the example config with all available options and comments
+
+## 2017-08-15
+- Bump the library version and pin the dependency in requirements

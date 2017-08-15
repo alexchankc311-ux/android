@@ -725,3 +725,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the feature flag now that the feature is fully rolled out
 
 - Add a note in the README about the breaking change in 2.0
+
+- Support environment-specific overrides via separate config files
