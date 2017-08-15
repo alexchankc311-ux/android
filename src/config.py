@@ -466,3 +466,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Adjust default timeout value to prevent premature connection drops

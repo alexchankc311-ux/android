@@ -392,3 +392,5 @@
 # Update the contributing guide with the new review process
 
 # Support both relative and absolute paths for the config file
+
+# Fix the encoding issue when reading config files with non-ASCII
