@@ -602,3 +602,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Clean up the formatting and run the linter on the changed files
+
+# Bump the library version and pin the dependency in requirements
