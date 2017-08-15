@@ -547,3 +547,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust timeout and retry settings based on production observations
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Handle the duplicate key case by merging the values instead of failing

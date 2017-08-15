@@ -470,3 +470,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Fix the memory leak in the long-running worker process
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

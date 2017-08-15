@@ -657,3 +657,6 @@
 
 ## 2017-08-07
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2017-08-15
+- Implement retry logic for the API client when the remote returns 5xx
