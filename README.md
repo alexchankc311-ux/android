@@ -545,3 +545,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the default concurrency limit based on load test results
 
 - Adjust timeout and retry settings based on production observations
+
+- Handle the duplicate key case by merging the values instead of failing
