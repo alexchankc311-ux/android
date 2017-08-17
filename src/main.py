@@ -418,3 +418,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Handle the case when the external service returns an empty list
+
+# Simplify error messages so they are actionable for the end user
