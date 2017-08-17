@@ -606,3 +606,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Remove the deprecated wrapper and use the library API directly
