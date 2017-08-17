@@ -666,3 +666,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Remove the experimental feature that didn't make it into the release
