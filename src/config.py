@@ -664,3 +664,5 @@
 # Correct the default path used when no config file is specified
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Bump version to 1.2.0 and add changelog entry for the new features

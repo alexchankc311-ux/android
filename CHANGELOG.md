@@ -894,3 +894,6 @@
 
 ## 2017-08-15
 - Handle the partial write case and retry the remaining bytes
+
+## 2017-08-17
+- Simplify the main loop by extracting request handling into a dedicated function

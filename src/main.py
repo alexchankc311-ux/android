@@ -608,3 +608,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Implement a simple metrics endpoint for Prometheus scraping
