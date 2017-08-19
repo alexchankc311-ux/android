@@ -422,3 +422,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Correct the default value for the feature flag in production
+
+# Adjust buffer size for the stream reader to reduce memory usage
