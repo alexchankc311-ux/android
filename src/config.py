@@ -670,3 +670,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Add integration test that covers the full flow from request to response

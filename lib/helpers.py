@@ -666,3 +666,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Simplify the config validation by using a declarative schema
+
+# Clean up leftover code from the previous implementation
