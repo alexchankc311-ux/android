@@ -729,3 +729,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support environment-specific overrides via separate config files
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Correct the default path used when no config file is specified

@@ -664,3 +664,5 @@
 # Support passing secrets via a separate file for security
 
 # Refactor error handling to use a custom exception hierarchy
+
+# Simplify the config validation by using a declarative schema
