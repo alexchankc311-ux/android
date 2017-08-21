@@ -668,3 +668,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Remove the experimental feature that didn't make it into the release
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
