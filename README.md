@@ -551,3 +551,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle the duplicate key case by merging the values instead of failing
 
 - Correct the docstring to match the actual behavior of the function
+
+- Bump dependency to get the security fix for the reported CVE
