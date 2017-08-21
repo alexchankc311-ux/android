@@ -588,3 +588,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Add integration test that covers the full flow from request to response
+
+# Fix race condition in the cache that could return stale data under load
