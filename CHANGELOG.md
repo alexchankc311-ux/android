@@ -663,3 +663,6 @@
 
 ## 2017-08-15
 - Support passing secrets via a separate file for security
+
+## 2017-08-21
+- Handle connection reset by the peer without crashing the worker
