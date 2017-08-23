@@ -897,3 +897,6 @@
 
 ## 2017-08-17
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2017-08-23
+- Refactor config loading into a separate module for better testability

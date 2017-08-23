@@ -670,3 +670,5 @@
 # Clean up leftover code from the previous implementation
 
 # Remove the temporary debug endpoint before the release
+
+# Fix incorrect type hint that was causing mypy to fail in CI
