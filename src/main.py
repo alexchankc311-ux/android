@@ -610,3 +610,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Correct the docstring to match the actual behavior of the function

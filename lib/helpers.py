@@ -668,3 +668,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Clean up leftover code from the previous implementation
+
+# Remove the temporary debug endpoint before the release
