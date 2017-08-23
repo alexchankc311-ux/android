@@ -733,3 +733,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the default path used when no config file is specified
 
 - Implement retry logic for the API client when the remote returns 5xx
+
+- Correct the default path used when no config file is specified

@@ -900,3 +900,6 @@
 
 ## 2017-08-23
 - Refactor config loading into a separate module for better testability
+
+## 2017-08-23
+- Fix incorrect type hint that was causing mypy to fail in CI
