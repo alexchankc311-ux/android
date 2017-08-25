@@ -553,3 +553,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the docstring to match the actual behavior of the function
 
 - Bump dependency to get the security fix for the reported CVE
+
+- Update the changelog with the fixes included in this release
