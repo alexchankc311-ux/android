@@ -592,3 +592,5 @@
 # Refactor the client to use async context manager for the session
 
 # Clean up the commented-out code that was left from debugging
+
+# Adjust buffer size for the stream reader to reduce memory usage

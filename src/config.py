@@ -674,3 +674,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Simplify the validation flow by reusing the same schema
+
+# Clean up leftover code from the previous implementation

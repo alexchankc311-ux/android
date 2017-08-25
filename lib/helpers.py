@@ -672,3 +672,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Adjust default timeout value to prevent premature connection drops
