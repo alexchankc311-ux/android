@@ -396,3 +396,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Bump the library version and pin the dependency in requirements
+
+# Improve performance by caching the result of the expensive lookup

@@ -444,3 +444,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Simplify error messages so they are actionable for the end user
+
+# Adjust buffer size for the stream reader to reduce memory usage
