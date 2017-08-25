@@ -903,3 +903,6 @@
 
 ## 2017-08-23
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+## 2017-08-25
+- Correct typo in the error message shown when validation fails
