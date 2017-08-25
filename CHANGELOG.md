@@ -906,3 +906,6 @@
 
 ## 2017-08-25
 - Correct typo in the error message shown when validation fails
+
+## 2017-08-25
+- Implement fallback to default value when config key is missing
