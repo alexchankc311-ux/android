@@ -464,3 +464,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Remove the temporary debug endpoint before the release
