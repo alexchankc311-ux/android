@@ -672,3 +672,6 @@
 
 ## 2017-08-29
 - Add validation for the config schema before applying settings
+
+## 2017-08-29
+- Correct the docstring to match the actual behavior of the function
