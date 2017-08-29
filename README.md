@@ -735,3 +735,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Correct the default path used when no config file is specified
+
+- Add integration test that covers the full flow from request to response
