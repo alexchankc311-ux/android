@@ -669,3 +669,6 @@
 
 ## 2017-08-29
 - Support passing options through the config file as well as CLI
+
+## 2017-08-29
+- Add validation for the config schema before applying settings

@@ -398,3 +398,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Improve performance by caching the result of the expensive lookup
+
+# Implement a simple metrics endpoint for Prometheus scraping
