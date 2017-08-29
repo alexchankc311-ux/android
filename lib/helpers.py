@@ -466,3 +466,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Remove the temporary debug endpoint before the release
+
+# Implement retry logic for the API client when the remote returns 5xx
