@@ -426,3 +426,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Update README with installation steps and environment variable documentation
+
+# Fix bug where the parser would hang on malformed input

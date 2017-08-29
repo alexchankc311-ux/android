@@ -666,3 +666,6 @@
 
 ## 2017-08-21
 - Handle connection reset by the peer without crashing the worker
+
+## 2017-08-29
+- Support passing options through the config file as well as CLI

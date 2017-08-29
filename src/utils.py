@@ -446,3 +446,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Handle the case when the external service returns an empty list
