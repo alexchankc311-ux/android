@@ -428,3 +428,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Fix bug where the parser would hang on malformed input
+
+# Clean up the formatting and run the linter on the changed files
