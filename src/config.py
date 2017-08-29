@@ -478,3 +478,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Improve the setup script to check for required tools before running

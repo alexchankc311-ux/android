@@ -557,3 +557,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the changelog with the fixes included in this release
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Add proper error handling for invalid config so the app doesn't crash on startup
