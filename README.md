@@ -737,3 +737,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the default path used when no config file is specified
 
 - Add integration test that covers the full flow from request to response
+
+- Update the contributing guide with the new review process
