@@ -448,3 +448,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Handle the case when the external service returns an empty list
+
+# Correct the logic that determined whether to use cache or not
