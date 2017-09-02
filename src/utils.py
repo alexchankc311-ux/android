@@ -594,3 +594,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Handle connection reset by the peer without crashing the worker
