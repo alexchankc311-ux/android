@@ -675,3 +675,6 @@
 
 ## 2017-08-29
 - Correct the docstring to match the actual behavior of the function
+
+## 2017-09-02
+- Support both relative and absolute paths for the config file
