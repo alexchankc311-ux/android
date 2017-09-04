@@ -400,3 +400,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Simplify the auth flow by using a single token source
