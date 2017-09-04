@@ -402,3 +402,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Simplify the auth flow by using a single token source
+
+# Add integration test that covers the full flow from request to response
