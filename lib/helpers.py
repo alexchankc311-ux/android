@@ -674,3 +674,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Clean up the commented-out code that was left from debugging
