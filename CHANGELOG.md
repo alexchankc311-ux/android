@@ -678,3 +678,6 @@
 
 ## 2017-09-02
 - Support both relative and absolute paths for the config file
+
+## 2017-09-04
+- Refactor the helper to accept an optional callback for progress
