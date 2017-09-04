@@ -598,3 +598,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Update the API docs with the new query parameters and examples
+
+# Improve the default config so it works out of the box for dev
