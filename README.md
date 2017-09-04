@@ -739,3 +739,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add integration test that covers the full flow from request to response
 
 - Update the contributing guide with the new review process
+
+- Refactor the main entry point to make it easier to test

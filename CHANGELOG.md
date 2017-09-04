@@ -909,3 +909,6 @@
 
 ## 2017-08-25
 - Implement fallback to default value when config key is missing
+
+## 2017-09-04
+- Add a small delay between retries to avoid thundering herd
