@@ -741,3 +741,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the contributing guide with the new review process
 
 - Refactor the main entry point to make it easier to test
+
+- Add proper error handling for invalid config so the app doesn't crash on startup
