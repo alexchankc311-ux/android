@@ -912,3 +912,6 @@
 
 ## 2017-09-04
 - Add a small delay between retries to avoid thundering herd
+
+## 2017-09-06
+- Update the API docs with the new query parameters and examples
