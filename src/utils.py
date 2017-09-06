@@ -454,3 +454,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Update the license file and add the new third-party notices
