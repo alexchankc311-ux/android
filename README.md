@@ -559,3 +559,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the pool size to match the actual concurrency we need
 
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+- Update the contributing guide with the new review process
