@@ -606,3 +606,5 @@
 # Handle missing optional field in the response without raising
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Add a comment explaining why we disable the linter on this line
