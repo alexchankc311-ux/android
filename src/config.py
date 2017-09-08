@@ -676,3 +676,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Clean up leftover code from the previous implementation
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
