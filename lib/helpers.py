@@ -468,3 +468,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Implement request ID propagation for better tracing across services

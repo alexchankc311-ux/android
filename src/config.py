@@ -482,3 +482,5 @@
 # Improve the setup script to check for required tools before running
 
 # Support optional config file path via env var for easier deployment
+
+# Correct the default so it matches what the documentation says
