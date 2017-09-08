@@ -915,3 +915,6 @@
 
 ## 2017-09-06
 - Update the API docs with the new query parameters and examples
+
+## 2017-09-08
+- Clean up debug print statements before the release
