@@ -676,3 +676,5 @@
 # Adjust default timeout value to prevent premature connection drops
 
 # Clean up the commented-out code that was left from debugging
+
+# Improve the CLI help text so it's clear how to use each option
