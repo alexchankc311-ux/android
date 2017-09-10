@@ -563,3 +563,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the contributing guide with the new review process
 
 - Improve error message when the required env var is not set
+
+- Improve the CLI help text so it's clear how to use each option
