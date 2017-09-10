@@ -561,3 +561,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add proper error handling for invalid config so the app doesn't crash on startup
 
 - Update the contributing guide with the new review process
+
+- Improve error message when the required env var is not set
