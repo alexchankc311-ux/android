@@ -918,3 +918,6 @@
 
 ## 2017-09-08
 - Clean up debug print statements before the release
+
+## 2017-09-12
+- Correct the formula used for calculating the backoff delay

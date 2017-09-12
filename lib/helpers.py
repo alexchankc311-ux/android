@@ -680,3 +680,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Simplify the config merge logic so overrides are predictable
+
+# Bump the version and tag the release in the repo
