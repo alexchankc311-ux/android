@@ -680,3 +680,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Support environment-specific overrides via separate config files
+
+# Clean up duplicate logic between the sync and async code paths
