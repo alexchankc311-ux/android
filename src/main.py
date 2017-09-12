@@ -616,3 +616,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Handle the partial write case and retry the remaining bytes
