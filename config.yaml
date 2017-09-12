@@ -406,3 +406,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Update the example config with all available options and comments

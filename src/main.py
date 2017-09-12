@@ -434,3 +434,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Support loading config from multiple files with later overriding earlier
+
+# Simplify the build script by using the same steps for dev and prod
