@@ -470,3 +470,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Implement request ID propagation for better tracing across services
+
+# Remove deprecated CLI flag and update docs to use the new option

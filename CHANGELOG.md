@@ -681,3 +681,6 @@
 
 ## 2017-09-04
 - Refactor the helper to accept an optional callback for progress
+
+## 2017-09-12
+- Implement retry logic for the API client when the remote returns 5xx
