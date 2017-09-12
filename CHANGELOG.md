@@ -684,3 +684,6 @@
 
 ## 2017-09-12
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2017-09-12
+- Update the API docs with the new query parameters and examples
