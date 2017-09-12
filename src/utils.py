@@ -598,3 +598,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Clean up the formatting and run the linter on the changed files
+
+# Add a small delay between retries to avoid thundering herd
