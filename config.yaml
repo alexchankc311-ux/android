@@ -610,3 +610,5 @@
 # Add a comment explaining why we disable the linter on this line
 
 # Implement a simple health check endpoint for the load balancer
+
+# Remove hardcoded credentials and move to env-based configuration

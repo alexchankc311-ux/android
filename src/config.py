@@ -684,3 +684,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Support optional config file path via env var for easier deployment
+
+# Fix the off-by-one error in the date range iterator
