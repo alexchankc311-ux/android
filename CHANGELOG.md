@@ -687,3 +687,6 @@
 
 ## 2017-09-12
 - Update the API docs with the new query parameters and examples
+
+## 2017-09-12
+- Simplify the CLI by merging the two similar subcommands into one

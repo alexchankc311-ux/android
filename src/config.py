@@ -484,3 +484,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Correct the default so it matches what the documentation says
+
+# Adjust timeout and retry settings based on production observations
