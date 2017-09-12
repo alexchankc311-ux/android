@@ -456,3 +456,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Update the license file and add the new third-party notices
+
+# Remove hardcoded credentials and move to env-based configuration
