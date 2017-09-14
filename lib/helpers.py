@@ -474,3 +474,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Adjust the default concurrency limit based on load test results
+
+# Adjust the pool size to match the actual concurrency we need
