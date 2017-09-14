@@ -618,3 +618,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Handle the partial write case and retry the remaining bytes
+
+# Add integration test that covers the full flow from request to response
