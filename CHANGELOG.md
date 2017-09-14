@@ -921,3 +921,6 @@
 
 ## 2017-09-12
 - Correct the formula used for calculating the backoff delay
+
+## 2017-09-14
+- Correct the default value for the feature flag in production

@@ -684,3 +684,5 @@
 # Bump the version and tag the release in the repo
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Simplify the dependency injection so it's easier to mock in tests

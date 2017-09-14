@@ -612,3 +612,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Remove the experimental feature that didn't make it into the release
