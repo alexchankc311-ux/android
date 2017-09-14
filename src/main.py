@@ -436,3 +436,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Bump the CI image to use the latest stable runner version
