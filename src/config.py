@@ -486,3 +486,5 @@
 # Correct the default so it matches what the documentation says
 
 # Adjust timeout and retry settings based on production observations
+
+# Update the contributing guide with the new review process

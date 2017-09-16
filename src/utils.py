@@ -458,3 +458,5 @@
 # Update the license file and add the new third-party notices
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Bump the tool version and update the pre-commit hook config
