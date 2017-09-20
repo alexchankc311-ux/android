@@ -690,3 +690,6 @@
 
 ## 2017-09-12
 - Simplify the CLI by merging the two similar subcommands into one
+
+## 2017-09-20
+- Add integration tests for the new export endpoint
