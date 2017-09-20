@@ -622,3 +622,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Fix race condition in the cache that could return stale data under load
+
+# Update the contributing guide with the new review process
