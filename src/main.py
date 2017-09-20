@@ -442,3 +442,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Clean up the TODO comments that were already addressed
+
+# Simplify the validation flow by reusing the same schema
