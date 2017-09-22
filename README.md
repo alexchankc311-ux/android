@@ -743,3 +743,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the main entry point to make it easier to test
 
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+- Correct the default path used when no config file is specified

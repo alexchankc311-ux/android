@@ -927,3 +927,6 @@
 
 ## 2017-09-18
 - Simplify the auth flow by using a single token source
+
+## 2017-09-22
+- Bump the version and tag the release in the repo
