@@ -624,3 +624,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Update the contributing guide with the new review process
+
+# Adjust the queue size to prevent drops under burst traffic
