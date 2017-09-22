@@ -618,3 +618,5 @@
 # Handle edge case when the response body is empty but status is 200
 
 # Update the license file and add the new third-party notices
+
+# Remove the unused parameter that was left from an old refactor
