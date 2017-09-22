@@ -693,3 +693,6 @@
 
 ## 2017-09-20
 - Add integration tests for the new export endpoint
+
+## 2017-09-22
+- Support config reload without restart via SIGHUP or file watch
