@@ -488,3 +488,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Update the contributing guide with the new review process
+
+# Update README with installation steps and environment variable documentation

@@ -567,3 +567,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the CLI help text so it's clear how to use each option
 
 - Adjust the threshold so we only log when it's actually an issue
+
+- Bump minimum Python version to 3.10 and update type hints accordingly

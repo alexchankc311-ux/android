@@ -699,3 +699,6 @@
 
 ## 2017-09-22
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2017-09-22
+- Simplify the build script by using the same steps for dev and prod
