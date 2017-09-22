@@ -705,3 +705,6 @@
 
 ## 2017-09-22
 - Correct the formula used for calculating the backoff delay
+
+## 2017-09-22
+- Adjust the threshold so we only log when it's actually an issue
