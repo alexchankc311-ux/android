@@ -702,3 +702,6 @@
 
 ## 2017-09-22
 - Simplify the build script by using the same steps for dev and prod
+
+## 2017-09-22
+- Correct the formula used for calculating the backoff delay

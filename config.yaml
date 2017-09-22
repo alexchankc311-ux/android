@@ -422,3 +422,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Support passing secrets via a separate file for security
