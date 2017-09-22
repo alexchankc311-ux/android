@@ -565,3 +565,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve error message when the required env var is not set
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Adjust the threshold so we only log when it's actually an issue

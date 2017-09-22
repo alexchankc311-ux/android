@@ -420,3 +420,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Implement a simple health check endpoint for the load balancer
+
+# Remove obsolete workaround now that the upstream bug is fixed
