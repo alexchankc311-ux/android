@@ -604,3 +604,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Add integration tests for the new export endpoint
+
+# Simplify the main loop by extracting request handling into a dedicated function

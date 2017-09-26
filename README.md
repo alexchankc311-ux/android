@@ -745,3 +745,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add proper error handling for invalid config so the app doesn't crash on startup
 
 - Correct the default path used when no config file is specified
+
+- Correct the docstring to match the actual behavior of the function
