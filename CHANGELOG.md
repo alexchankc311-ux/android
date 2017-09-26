@@ -930,3 +930,6 @@
 
 ## 2017-09-22
 - Bump the version and tag the release in the repo
+
+## 2017-09-26
+- Update the deployment docs with the new environment variables
