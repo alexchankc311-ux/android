@@ -608,3 +608,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Clean up the commented-out code that was left from debugging
