@@ -571,3 +571,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump minimum Python version to 3.10 and update type hints accordingly
 
 - Support config reload without restart via SIGHUP or file watch
+
+- Refactor config loading into a separate module for better testability
