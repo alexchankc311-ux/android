@@ -460,3 +460,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Bump the tool version and update the pre-commit hook config
+
+# Clean up leftover code from the previous implementation

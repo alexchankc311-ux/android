@@ -478,3 +478,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Improve error message when the required env var is not set
+
+# Improve the startup time by lazy-loading the heavy modules
