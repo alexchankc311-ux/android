@@ -606,3 +606,5 @@
 # Add integration tests for the new export endpoint
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
