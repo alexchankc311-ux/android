@@ -616,3 +616,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Refactor the helper to accept an optional callback for progress
+
+# Adjust log level for noisy messages that were filling the logs

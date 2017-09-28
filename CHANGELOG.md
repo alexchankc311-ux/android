@@ -936,3 +936,6 @@
 
 ## 2017-09-28
 - Implement a simple health check endpoint for the load balancer
+
+## 2017-09-28
+- Improve the startup time by lazy-loading the heavy modules
