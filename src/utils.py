@@ -614,3 +614,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Implement proper backoff with jitter for the retry logic
+
+# Refactor the helper to accept an optional callback for progress

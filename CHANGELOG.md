@@ -933,3 +933,6 @@
 
 ## 2017-09-26
 - Update the deployment docs with the new environment variables
+
+## 2017-09-28
+- Implement a simple health check endpoint for the load balancer

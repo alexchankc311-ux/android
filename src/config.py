@@ -690,3 +690,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Handle the case when the external service returns an empty list
