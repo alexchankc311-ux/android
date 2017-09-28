@@ -688,3 +688,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Add integration tests for the new export endpoint
+
+# Update dependencies and resolve compatibility warning from pytest

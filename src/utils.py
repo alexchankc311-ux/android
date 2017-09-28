@@ -610,3 +610,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Clean up the commented-out code that was left from debugging
+
+# Remove the experimental feature that didn't make it into the release
