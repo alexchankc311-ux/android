@@ -747,3 +747,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the default path used when no config file is specified
 
 - Correct the docstring to match the actual behavior of the function
+
+- Support passing secrets via a separate file for security
