@@ -628,3 +628,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Handle the case when the config file exists but is not readable

@@ -939,3 +939,6 @@
 
 ## 2017-09-28
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2017-10-02
+- Fix race condition in the cache that could return stale data under load
