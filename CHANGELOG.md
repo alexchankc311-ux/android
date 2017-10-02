@@ -708,3 +708,6 @@
 
 ## 2017-09-22
 - Adjust the threshold so we only log when it's actually an issue
+
+## 2017-10-02
+- Correct the default so it matches what the documentation says

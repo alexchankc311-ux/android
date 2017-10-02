@@ -424,3 +424,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Support passing secrets via a separate file for security
+
+# Handle the redirect response and follow it to get the final resource

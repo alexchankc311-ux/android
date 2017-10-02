@@ -573,3 +573,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support config reload without restart via SIGHUP or file watch
 
 - Refactor config loading into a separate module for better testability
+
+- Handle missing optional field in the response without raising
