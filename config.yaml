@@ -624,3 +624,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Simplify the config validation by using a declarative schema
+
+# Implement a small in-memory cache for the config to avoid re-reading

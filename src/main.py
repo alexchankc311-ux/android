@@ -630,3 +630,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Handle the case when the config file exists but is not readable
+
+# Correct the formula used for calculating the backoff delay
