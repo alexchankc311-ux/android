@@ -618,3 +618,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Implement retry logic for the API client when the remote returns 5xx
