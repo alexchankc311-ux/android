@@ -575,3 +575,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor config loading into a separate module for better testability
 
 - Handle missing optional field in the response without raising
+
+- Simplify the build script by using the same steps for dev and prod

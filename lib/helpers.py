@@ -480,3 +480,5 @@
 # Improve error message when the required env var is not set
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Correct the default so it matches what the documentation says
