@@ -448,3 +448,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Handle the partial write case and retry the remaining bytes
+
+# Update README with installation steps and environment variable documentation

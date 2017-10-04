@@ -577,3 +577,5 @@ It helps others discover the project and motivates us to keep improving.
 - Handle missing optional field in the response without raising
 
 - Simplify the build script by using the same steps for dev and prod
+
+- Bump version to 1.2.0 and add changelog entry for the new features
