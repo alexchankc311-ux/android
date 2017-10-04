@@ -632,3 +632,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Correct the formula used for calculating the backoff delay
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
