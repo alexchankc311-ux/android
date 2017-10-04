@@ -711,3 +711,6 @@
 
 ## 2017-10-02
 - Correct the default so it matches what the documentation says
+
+## 2017-10-04
+- Add validation for the config schema before applying settings
