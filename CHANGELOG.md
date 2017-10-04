@@ -945,3 +945,6 @@
 
 ## 2017-10-04
 - Refactor the parser to use a proper state machine instead of regex
+
+## 2017-10-04
+- Adjust log level for noisy messages that were filling the logs
