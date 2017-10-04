@@ -482,3 +482,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Correct the default so it matches what the documentation says
+
+# Adjust the default concurrency limit based on load test results
