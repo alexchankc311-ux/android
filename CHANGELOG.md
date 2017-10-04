@@ -942,3 +942,6 @@
 
 ## 2017-10-02
 - Fix race condition in the cache that could return stale data under load
+
+## 2017-10-04
+- Refactor the parser to use a proper state machine instead of regex
