@@ -634,3 +634,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Adjust the default concurrency limit based on load test results
+
+# Refactor error handling to use a custom exception hierarchy
