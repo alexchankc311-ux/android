@@ -751,3 +751,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support passing secrets via a separate file for security
 
 - Clean up unused imports and fix formatting to match the project style guide
+
+- Refactor config loading into a separate module for better testability
