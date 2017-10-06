@@ -951,3 +951,6 @@
 
 ## 2017-10-04
 - Clean up the deprecated alias and point callers to the new name
+
+## 2017-10-06
+- Fix the off-by-one error in the date range iterator

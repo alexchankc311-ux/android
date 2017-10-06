@@ -634,3 +634,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Update README with installation steps and environment variable documentation
