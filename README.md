@@ -581,3 +581,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump version to 1.2.0 and add changelog entry for the new features
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Simplify the build script by using the same steps for dev and prod
