@@ -954,3 +954,6 @@
 
 ## 2017-10-06
 - Fix the off-by-one error in the date range iterator
+
+## 2017-10-10
+- Improve the CLI help text so it's clear how to use each option

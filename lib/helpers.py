@@ -694,3 +694,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Update the API docs with the new query parameters and examples
+
+# Fix race condition in the cache that could return stale data under load

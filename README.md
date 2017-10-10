@@ -755,3 +755,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor config loading into a separate module for better testability
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Simplify error messages so they are actionable for the end user
