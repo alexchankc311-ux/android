@@ -753,3 +753,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up unused imports and fix formatting to match the project style guide
 
 - Refactor config loading into a separate module for better testability
+
+- Adjust buffer size for the stream reader to reduce memory usage
