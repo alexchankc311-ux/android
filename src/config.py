@@ -696,3 +696,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Update the changelog with the fixes included in this release
+
+# Clean up the commented-out code that was left from debugging
