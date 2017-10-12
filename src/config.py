@@ -692,3 +692,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Handle the case when the external service returns an empty list
+
+# Simplify the main loop by extracting request handling into a dedicated function
