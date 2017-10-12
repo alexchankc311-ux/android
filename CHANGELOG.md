@@ -957,3 +957,6 @@
 
 ## 2017-10-10
 - Improve the CLI help text so it's clear how to use each option
+
+## 2017-10-12
+- Clean up the formatting and run the linter on the changed files

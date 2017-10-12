@@ -698,3 +698,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Support passing secrets via a separate file for security
