@@ -498,3 +498,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Update the changelog with the fixes included in this release
