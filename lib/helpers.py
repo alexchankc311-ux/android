@@ -696,3 +696,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Fix race condition in the cache that could return stale data under load
+
+# Remove hardcoded credentials and move to env-based configuration

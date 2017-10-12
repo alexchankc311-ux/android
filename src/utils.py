@@ -626,3 +626,5 @@
 # Update the deployment docs with the new environment variables
 
 # Adjust the default concurrency limit based on load test results
+
+# Support passing options through the config file as well as CLI
