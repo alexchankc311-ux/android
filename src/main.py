@@ -636,3 +636,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Update README with installation steps and environment variable documentation
+
+# Adjust the queue size to prevent drops under burst traffic
