@@ -757,3 +757,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Simplify error messages so they are actionable for the end user
+
+- Add a small delay between retries to avoid thundering herd

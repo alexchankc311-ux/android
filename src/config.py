@@ -698,3 +698,5 @@
 # Update the changelog with the fixes included in this release
 
 # Clean up the commented-out code that was left from debugging
+
+# Improve logging so we can trace requests through the pipeline in production
