@@ -628,3 +628,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Support passing options through the config file as well as CLI
+
+# Fix the memory leak in the long-running worker process
