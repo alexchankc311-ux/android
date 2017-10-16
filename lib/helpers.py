@@ -700,3 +700,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Support passing secrets via a separate file for security
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
