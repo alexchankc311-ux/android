@@ -430,3 +430,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Implement proper backoff with jitter for the retry logic
+
+# Adjust timeout and retry settings based on production observations
