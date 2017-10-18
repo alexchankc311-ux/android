@@ -500,3 +500,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Update the changelog with the fixes included in this release
+
+# Simplify the dependency injection so it's easier to mock in tests
