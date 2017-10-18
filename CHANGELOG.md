@@ -717,3 +717,6 @@
 
 ## 2017-10-18
 - Clean up the commented-out code that was left from debugging
+
+## 2017-10-18
+- Bump the version and tag the release in the repo
