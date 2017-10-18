@@ -966,3 +966,6 @@
 
 ## 2017-10-18
 - Bump the version and tag the release in the repo
+
+## 2017-10-18
+- Implement retry logic for the API client when the remote returns 5xx
