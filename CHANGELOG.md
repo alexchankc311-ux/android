@@ -714,3 +714,6 @@
 
 ## 2017-10-04
 - Add validation for the config schema before applying settings
+
+## 2017-10-18
+- Clean up the commented-out code that was left from debugging
