@@ -702,3 +702,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Simplify the dependency injection so it's easier to mock in tests
+
+# Adjust the queue size to prevent drops under burst traffic

@@ -960,3 +960,6 @@
 
 ## 2017-10-12
 - Clean up the formatting and run the linter on the changed files
+
+## 2017-10-18
+- Refactor config loading into a separate module for better testability
