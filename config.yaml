@@ -640,3 +640,5 @@
 # Support passing options through the config file as well as CLI
 
 # Update the license file and add the new third-party notices
+
+# Remove deprecated CLI flag and update docs to use the new option
