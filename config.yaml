@@ -644,3 +644,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Handle the redirect response and follow it to get the final resource
+
+# Correct the formula used for calculating the backoff delay
