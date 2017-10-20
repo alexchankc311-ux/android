@@ -706,3 +706,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Bump the Docker base image to get the latest security patches

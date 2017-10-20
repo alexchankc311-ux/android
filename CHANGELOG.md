@@ -975,3 +975,6 @@
 
 ## 2017-10-20
 - Simplify the auth flow by using a single token source
+
+## 2017-10-20
+- Refactor the helper to accept an optional callback for progress
