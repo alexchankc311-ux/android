@@ -642,3 +642,5 @@
 # Improve error message when the required env var is not set
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Bump the version and tag the release in the repo
