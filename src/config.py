@@ -708,3 +708,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Bump the Docker base image to get the latest security patches
+
+# Handle the redirect response and follow it to get the final resource
