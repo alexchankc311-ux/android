@@ -969,3 +969,6 @@
 
 ## 2017-10-18
 - Implement retry logic for the API client when the remote returns 5xx
+
+## 2017-10-20
+- Remove the temporary debug endpoint before the release
