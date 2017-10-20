@@ -972,3 +972,6 @@
 
 ## 2017-10-20
 - Remove the temporary debug endpoint before the release
+
+## 2017-10-20
+- Simplify the auth flow by using a single token source
