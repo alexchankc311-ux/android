@@ -761,3 +761,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add a small delay between retries to avoid thundering herd
 
 - Adjust the default concurrency limit based on load test results
+
+- Improve the error recovery when the database connection is lost
