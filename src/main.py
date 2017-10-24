@@ -452,3 +452,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Implement fallback to default value when config key is missing

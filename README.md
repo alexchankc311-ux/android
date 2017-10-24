@@ -585,3 +585,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the build script by using the same steps for dev and prod
 
 - Clean up the test fixtures and move shared data to a single file
+
+- Remove the deprecated wrapper and use the library API directly
