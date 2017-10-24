@@ -708,3 +708,5 @@
 # Bump the library version and pin the dependency in requirements
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Correct the docstring to match the actual behavior of the function

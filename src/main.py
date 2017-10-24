@@ -644,3 +644,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Bump the version and tag the release in the repo
+
+# Correct the default path used when no config file is specified
