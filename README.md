@@ -763,3 +763,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the default concurrency limit based on load test results
 
 - Improve the error recovery when the database connection is lost
+
+- Adjust the default concurrency limit based on load test results
