@@ -726,3 +726,6 @@
 
 ## 2017-10-26
 - Refactor config loading into a separate module for better testability
+
+## 2017-10-26
+- Handle timeout gracefully and return a clear error to the caller
