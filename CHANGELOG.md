@@ -720,3 +720,6 @@
 
 ## 2017-10-18
 - Bump the version and tag the release in the repo
+
+## 2017-10-26
+- Bump the version and tag the release in the repo
