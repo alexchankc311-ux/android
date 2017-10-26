@@ -632,3 +632,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Correct the comparison that was using the wrong operator
+
+# Update dependencies and resolve compatibility warning from pytest
