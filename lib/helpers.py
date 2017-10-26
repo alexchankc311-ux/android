@@ -500,3 +500,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Simplify the config merge logic so overrides are predictable
