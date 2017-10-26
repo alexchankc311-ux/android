@@ -502,3 +502,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Simplify the config merge logic so overrides are predictable
+
+# Handle connection reset by the peer without crashing the worker

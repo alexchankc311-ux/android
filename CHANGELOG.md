@@ -723,3 +723,6 @@
 
 ## 2017-10-26
 - Bump the version and tag the release in the repo
+
+## 2017-10-26
+- Refactor config loading into a separate module for better testability
