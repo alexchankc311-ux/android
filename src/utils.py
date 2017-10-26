@@ -634,3 +634,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Update documentation to reflect the new API and usage examples

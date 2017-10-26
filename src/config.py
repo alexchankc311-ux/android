@@ -712,3 +712,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Update the API docs with the new query parameters and examples
+
+# Clean up the formatting and run the linter on the changed files

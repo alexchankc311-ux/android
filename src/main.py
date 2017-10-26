@@ -646,3 +646,5 @@
 # Bump the version and tag the release in the repo
 
 # Correct the default path used when no config file is specified
+
+# Remove the temporary debug endpoint before the release
