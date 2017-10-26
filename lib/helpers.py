@@ -710,3 +710,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Correct the docstring to match the actual behavior of the function
+
+# Simplify the config validation by using a declarative schema
