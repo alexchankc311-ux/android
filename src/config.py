@@ -710,3 +710,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Handle the redirect response and follow it to get the final resource
+
+# Update the API docs with the new query parameters and examples
