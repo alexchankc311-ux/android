@@ -978,3 +978,6 @@
 
 ## 2017-10-20
 - Refactor the helper to accept an optional callback for progress
+
+## 2017-10-28
+- Add validation for the config schema before applying settings
