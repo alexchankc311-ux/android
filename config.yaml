@@ -438,3 +438,5 @@
 # Correct the default value for the feature flag in production
 
 # Improve performance by caching the result of the expensive lookup
+
+# Correct the formula used for calculating the backoff delay
