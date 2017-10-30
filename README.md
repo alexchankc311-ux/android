@@ -587,3 +587,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the test fixtures and move shared data to a single file
 
 - Remove the deprecated wrapper and use the library API directly
+
+- Update the changelog with the fixes included in this release

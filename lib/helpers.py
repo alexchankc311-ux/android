@@ -504,3 +504,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Handle connection reset by the peer without crashing the worker
+
+# Refactor exports so the public API is clearer and easier to use

@@ -512,3 +512,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Improve the default config so it works out of the box for dev
+
+# Handle the case when the external service returns an empty list
