@@ -981,3 +981,6 @@
 
 ## 2017-10-28
 - Add validation for the config schema before applying settings
+
+## 2017-10-30
+- Support config reload without restart via SIGHUP or file watch
