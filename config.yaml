@@ -440,3 +440,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Correct the formula used for calculating the backoff delay
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
