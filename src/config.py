@@ -510,3 +510,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Simplify error messages so they are actionable for the end user
+
+# Improve the default config so it works out of the box for dev
