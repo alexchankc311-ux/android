@@ -648,3 +648,5 @@
 # Correct the default path used when no config file is specified
 
 # Remove the temporary debug endpoint before the release
+
+# Update the contributing guide with the new review process
