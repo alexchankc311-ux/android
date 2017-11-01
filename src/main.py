@@ -650,3 +650,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Update the contributing guide with the new review process
+
+# Fix the ordering of middleware so auth runs before the handler
