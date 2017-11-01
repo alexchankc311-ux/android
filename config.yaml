@@ -442,3 +442,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Clean up the deprecated alias and point callers to the new name
