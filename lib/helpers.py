@@ -508,3 +508,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Refactor the helper to accept an optional callback for progress
+
+# Clean up unused imports and fix formatting to match the project style guide

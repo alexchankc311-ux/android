@@ -468,3 +468,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Bump the version and tag the release in the repo
+
+# Handle the case when the config file exists but is not readable
