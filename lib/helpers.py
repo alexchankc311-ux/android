@@ -510,3 +510,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Refactor the client to use async context manager for the session
