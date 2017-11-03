@@ -512,3 +512,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Refactor the client to use async context manager for the session
+
+# Adjust the batch size to reduce memory usage on large inputs
