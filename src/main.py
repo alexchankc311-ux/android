@@ -652,3 +652,5 @@
 # Update the contributing guide with the new review process
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Refactor the main entry point to make it easier to test

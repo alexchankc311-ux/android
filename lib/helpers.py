@@ -714,3 +714,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Bump the Docker base image to get the latest security patches
+
+# Improve performance by caching the result of the expensive lookup
