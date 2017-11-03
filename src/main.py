@@ -656,3 +656,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Handle the redirect response and follow it to get the final resource
+
+# Correct the logic that determined whether to use cache or not

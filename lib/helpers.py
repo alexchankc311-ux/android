@@ -716,3 +716,5 @@
 # Bump the Docker base image to get the latest security patches
 
 # Improve performance by caching the result of the expensive lookup
+
+# Correct the comparison that was using the wrong operator
