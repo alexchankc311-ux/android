@@ -654,3 +654,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Refactor the main entry point to make it easier to test
+
+# Handle the redirect response and follow it to get the final resource
