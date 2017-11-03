@@ -767,3 +767,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the default concurrency limit based on load test results
 
 - Add integration test that covers the full flow from request to response
+
+- Fix the test that was flaky due to reliance on system time

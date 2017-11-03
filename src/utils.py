@@ -640,3 +640,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Fix the off-by-one error in the date range iterator
+
+# Refactor the main entry point to make it easier to test
