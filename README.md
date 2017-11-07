@@ -589,3 +589,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove the deprecated wrapper and use the library API directly
 
 - Update the changelog with the fixes included in this release
+
+- Support passing secrets via a separate file for security
