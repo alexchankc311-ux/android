@@ -729,3 +729,6 @@
 
 ## 2017-10-26
 - Handle timeout gracefully and return a clear error to the caller
+
+## 2017-11-07
+- Implement a small in-memory cache for the config to avoid re-reading

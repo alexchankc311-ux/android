@@ -516,3 +516,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Refactor the main entry point to make it easier to test
+
+# Remove the temporary debug endpoint before the release
