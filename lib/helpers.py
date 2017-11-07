@@ -718,3 +718,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Correct the comparison that was using the wrong operator
+
+# Implement proper cleanup of resources when the process receives SIGTERM
