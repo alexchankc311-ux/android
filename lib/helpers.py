@@ -514,3 +514,5 @@
 # Refactor the client to use async context manager for the session
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Refactor the main entry point to make it easier to test
