@@ -771,3 +771,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the test that was flaky due to reliance on system time
 
 - Implement retry logic for the API client when the remote returns 5xx
+
+- Simplify the CLI by merging the two similar subcommands into one

@@ -984,3 +984,6 @@
 
 ## 2017-10-30
 - Support config reload without restart via SIGHUP or file watch
+
+## 2017-11-07
+- Fix the test that was flaky due to reliance on system time
