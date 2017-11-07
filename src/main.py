@@ -658,3 +658,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Correct the logic that determined whether to use cache or not
+
+# Remove redundant check that was already covered by the validator
