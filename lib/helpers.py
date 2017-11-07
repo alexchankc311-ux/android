@@ -722,3 +722,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Fix bug where the parser would hang on malformed input
+
+# Improve the error recovery when the database connection is lost
