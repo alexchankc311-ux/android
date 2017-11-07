@@ -769,3 +769,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add integration test that covers the full flow from request to response
 
 - Fix the test that was flaky due to reliance on system time
+
+- Implement retry logic for the API client when the remote returns 5xx
