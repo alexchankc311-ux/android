@@ -718,3 +718,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Add validation for the config schema before applying settings
+
+# Remove the temporary debug endpoint before the release

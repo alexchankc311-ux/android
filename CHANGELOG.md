@@ -987,3 +987,6 @@
 
 ## 2017-11-07
 - Fix the test that was flaky due to reliance on system time
+
+## 2017-11-09
+- Refactor the data layer to separate read and write paths
