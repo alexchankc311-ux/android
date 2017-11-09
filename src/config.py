@@ -516,3 +516,5 @@
 # Handle the case when the external service returns an empty list
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Fix the ordering of middleware so auth runs before the handler

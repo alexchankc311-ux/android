@@ -466,3 +466,5 @@
 # Correct the default value for the feature flag in production
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Fix race condition in the cache that could return stale data under load
