@@ -990,3 +990,6 @@
 
 ## 2017-11-09
 - Refactor the data layer to separate read and write paths
+
+## 2017-11-09
+- Support both relative and absolute paths for the config file
