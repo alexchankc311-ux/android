@@ -732,3 +732,6 @@
 
 ## 2017-11-07
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2017-11-09
+- Bump the version and tag the release in the repo

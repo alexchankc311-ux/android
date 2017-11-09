@@ -518,3 +518,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Remove the temporary debug endpoint before the release
+
+# Refactor exports so the public API is clearer and easier to use
