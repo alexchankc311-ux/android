@@ -642,3 +642,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Refactor the main entry point to make it easier to test
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

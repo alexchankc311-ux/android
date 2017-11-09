@@ -720,3 +720,5 @@
 # Add validation for the config schema before applying settings
 
 # Remove the temporary debug endpoint before the release
+
+# Fix the memory leak in the long-running worker process
