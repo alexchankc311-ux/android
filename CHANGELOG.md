@@ -993,3 +993,6 @@
 
 ## 2017-11-09
 - Support both relative and absolute paths for the config file
+
+## 2017-11-13
+- Improve error message when the required env var is not set

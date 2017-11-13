@@ -662,3 +662,5 @@
 # Remove redundant check that was already covered by the validator
 
 # Correct typo in the error message shown when validation fails
+
+# Handle missing optional field in the response without raising

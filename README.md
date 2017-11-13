@@ -773,3 +773,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement retry logic for the API client when the remote returns 5xx
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Remove the feature flag now that the feature is fully rolled out
