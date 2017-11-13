@@ -476,3 +476,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Handle edge case when the response body is empty but status is 200
