@@ -520,3 +520,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Update the contributing guide with the new review process
