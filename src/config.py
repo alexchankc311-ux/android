@@ -724,3 +724,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Support passing options through the config file as well as CLI
+
+# Fix the memory leak in the long-running worker process
