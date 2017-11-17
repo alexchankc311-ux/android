@@ -472,3 +472,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Remove the temporary debug endpoint before the release
+
+# Correct the default value for the feature flag in production
