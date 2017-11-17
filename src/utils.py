@@ -644,3 +644,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Support passing secrets via a separate file for security
