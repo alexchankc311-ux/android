@@ -450,3 +450,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Fix the off-by-one error in the date range iterator
+
+# Refactor the client to use async context manager for the session

@@ -591,3 +591,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update the changelog with the fixes included in this release
 
 - Support passing secrets via a separate file for security
+
+- Bump the Docker base image to get the latest security patches
