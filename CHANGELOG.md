@@ -996,3 +996,6 @@
 
 ## 2017-11-13
 - Improve error message when the required env var is not set
+
+## 2017-11-19
+- Support config reload without restart via SIGHUP or file watch

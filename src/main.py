@@ -664,3 +664,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Handle missing optional field in the response without raising
+
+# Fix the ordering of middleware so auth runs before the handler
