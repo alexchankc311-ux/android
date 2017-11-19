@@ -999,3 +999,6 @@
 
 ## 2017-11-19
 - Support config reload without restart via SIGHUP or file watch
+
+## 2017-11-19
+- Add proper error handling for invalid config so the app doesn't crash on startup
