@@ -1002,3 +1002,6 @@
 
 ## 2017-11-19
 - Add proper error handling for invalid config so the app doesn't crash on startup
+
+## 2017-11-21
+- Implement fallback to default value when config key is missing

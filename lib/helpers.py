@@ -724,3 +724,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Improve the error recovery when the database connection is lost
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
