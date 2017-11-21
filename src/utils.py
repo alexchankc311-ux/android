@@ -646,3 +646,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Support passing secrets via a separate file for security
+
+# Add integration test that covers the full flow from request to response

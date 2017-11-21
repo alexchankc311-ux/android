@@ -1005,3 +1005,6 @@
 
 ## 2017-11-21
 - Implement fallback to default value when config key is missing
+
+## 2017-11-21
+- Bump the CI image to use the latest stable runner version
