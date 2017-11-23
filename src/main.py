@@ -668,3 +668,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Handle the case when the external service returns an empty list
