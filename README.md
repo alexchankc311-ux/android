@@ -593,3 +593,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support passing secrets via a separate file for security
 
 - Bump the Docker base image to get the latest security patches
+
+- Adjust the default concurrency limit based on load test results

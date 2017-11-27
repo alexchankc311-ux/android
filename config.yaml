@@ -456,3 +456,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Remove the temporary debug endpoint before the release
+
+# Simplify the config merge logic so overrides are predictable
