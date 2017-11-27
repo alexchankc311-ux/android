@@ -775,3 +775,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the CLI by merging the two similar subcommands into one
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Fix race condition in the cache that could return stale data under load
