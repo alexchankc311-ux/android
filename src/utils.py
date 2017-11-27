@@ -652,3 +652,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Remove deprecated CLI flag and update docs to use the new option

@@ -664,3 +664,5 @@
 # Add a note in the README about the breaking change in 2.0
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Fix the memory leak in the long-running worker process
