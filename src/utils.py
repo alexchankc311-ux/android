@@ -650,3 +650,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Adjust default timeout value to prevent premature connection drops
