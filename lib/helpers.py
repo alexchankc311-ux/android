@@ -522,3 +522,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Update the contributing guide with the new review process
+
+# Improve performance by caching the result of the expensive lookup

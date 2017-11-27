@@ -738,3 +738,6 @@
 
 ## 2017-11-27
 - Correct the logic that determined whether to use cache or not
+
+## 2017-11-27
+- Add a smoke test that runs in CI to catch obvious regressions
