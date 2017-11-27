@@ -458,3 +458,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Simplify the config merge logic so overrides are predictable
+
+# Simplify the config validation by using a declarative schema

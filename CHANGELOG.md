@@ -735,3 +735,6 @@
 
 ## 2017-11-09
 - Bump the version and tag the release in the repo
+
+## 2017-11-27
+- Correct the logic that determined whether to use cache or not
