@@ -1008,3 +1008,6 @@
 
 ## 2017-11-21
 - Bump the CI image to use the latest stable runner version
+
+## 2017-11-29
+- Correct the formula used for calculating the backoff delay
