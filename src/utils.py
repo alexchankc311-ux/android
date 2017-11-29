@@ -482,3 +482,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Support passing secrets via a separate file for security
