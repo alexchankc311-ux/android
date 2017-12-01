@@ -599,3 +599,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor config loading into a separate module for better testability
 
 - Simplify the auth flow by using a single token source
+
+- Fix the memory leak in the long-running worker process

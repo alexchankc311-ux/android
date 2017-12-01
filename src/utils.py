@@ -484,3 +484,5 @@
 # Fix the encoding issue when reading config files with non-ASCII
 
 # Support passing secrets via a separate file for security
+
+# Adjust the queue size to prevent drops under burst traffic
