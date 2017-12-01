@@ -597,3 +597,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the default concurrency limit based on load test results
 
 - Refactor config loading into a separate module for better testability
+
+- Simplify the auth flow by using a single token source

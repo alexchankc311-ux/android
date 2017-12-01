@@ -741,3 +741,6 @@
 
 ## 2017-11-27
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2017-12-01
+- Add a note in the README about the breaking change in 2.0
