@@ -478,3 +478,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Add a small delay between retries to avoid thundering herd
+
+# Correct the formula used for calculating the backoff delay

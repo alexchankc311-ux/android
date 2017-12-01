@@ -524,3 +524,5 @@
 # Update the contributing guide with the new review process
 
 # Improve performance by caching the result of the expensive lookup
+
+# Clean up debug print statements before the release
