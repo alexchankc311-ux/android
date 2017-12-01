@@ -460,3 +460,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Simplify the config validation by using a declarative schema
+
+# Update documentation to reflect the new API and usage examples
