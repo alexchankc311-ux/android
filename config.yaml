@@ -462,3 +462,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Update documentation to reflect the new API and usage examples
+
+# Remove the temporary debug endpoint before the release
