@@ -464,3 +464,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Remove the temporary debug endpoint before the release
+
+# Implement fallback to default value when config key is missing
