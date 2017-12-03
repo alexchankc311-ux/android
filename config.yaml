@@ -668,3 +668,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Simplify the CLI by merging the two similar subcommands into one
