@@ -674,3 +674,5 @@
 # Handle the case when the external service returns an empty list
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Correct the logic that determined whether to use cache or not
