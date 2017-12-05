@@ -488,3 +488,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Clean up the commented-out code that was left from debugging
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
