@@ -670,3 +670,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Handle the redirect response and follow it to get the final resource
