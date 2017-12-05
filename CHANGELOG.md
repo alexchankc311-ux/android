@@ -747,3 +747,6 @@
 
 ## 2017-12-05
 - Handle the case when the external service returns an empty list
+
+## 2017-12-05
+- Clean up the deprecated alias and point callers to the new name

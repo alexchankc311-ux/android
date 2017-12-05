@@ -490,3 +490,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Refactor the parser to use a proper state machine instead of regex

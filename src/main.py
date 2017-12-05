@@ -484,3 +484,5 @@
 # Fix the test that was flaky due to reliance on system time
 
 # Update the changelog with the fixes included in this release
+
+# Update the license file and add the new third-party notices
