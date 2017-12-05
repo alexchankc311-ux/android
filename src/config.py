@@ -524,3 +524,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Support environment-specific overrides via separate config files
+
+# Handle missing optional field in the response without raising
