@@ -734,3 +734,5 @@
 # Update the example config with all available options and comments
 
 # Handle connection reset by the peer without crashing the worker
+
+# Support optional config file path via env var for easier deployment

@@ -1014,3 +1014,6 @@
 
 ## 2017-12-05
 - Support config reload without restart via SIGHUP or file watch
+
+## 2017-12-05
+- Implement request ID propagation for better tracing across services
