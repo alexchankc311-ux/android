@@ -662,3 +662,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Fix the test that was flaky due to reliance on system time
+
+# Support passing secrets via a separate file for security

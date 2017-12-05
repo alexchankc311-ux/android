@@ -1011,3 +1011,6 @@
 
 ## 2017-11-29
 - Correct the formula used for calculating the backoff delay
+
+## 2017-12-05
+- Support config reload without restart via SIGHUP or file watch
