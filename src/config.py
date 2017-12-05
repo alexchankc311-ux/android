@@ -732,3 +732,5 @@
 # Handle missing optional field in the response without raising
 
 # Update the example config with all available options and comments
+
+# Handle connection reset by the peer without crashing the worker
