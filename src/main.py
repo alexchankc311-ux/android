@@ -482,3 +482,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Fix the test that was flaky due to reliance on system time
+
+# Update the changelog with the fixes included in this release

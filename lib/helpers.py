@@ -530,3 +530,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Implement proper backoff with jitter for the retry logic
+
+# Bump the tool version and update the pre-commit hook config

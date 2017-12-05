@@ -744,3 +744,6 @@
 
 ## 2017-12-01
 - Add a note in the README about the breaking change in 2.0
+
+## 2017-12-05
+- Handle the case when the external service returns an empty list
