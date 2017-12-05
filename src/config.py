@@ -526,3 +526,5 @@
 # Support environment-specific overrides via separate config files
 
 # Handle missing optional field in the response without raising
+
+# Simplify the main loop by extracting request handling into a dedicated function
