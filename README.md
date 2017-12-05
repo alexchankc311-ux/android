@@ -601,3 +601,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the auth flow by using a single token source
 
 - Fix the memory leak in the long-running worker process
+
+- Implement proper cleanup of resources when the process receives SIGTERM

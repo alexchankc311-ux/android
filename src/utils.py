@@ -492,3 +492,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Remove deprecated CLI flag and update docs to use the new option

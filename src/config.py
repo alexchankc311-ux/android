@@ -528,3 +528,5 @@
 # Handle missing optional field in the response without raising
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Support custom headers in the client for API key or auth tokens
