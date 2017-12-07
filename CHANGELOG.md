@@ -750,3 +750,6 @@
 
 ## 2017-12-05
 - Clean up the deprecated alias and point callers to the new name
+
+## 2017-12-07
+- Remove the experimental feature that didn't make it into the release

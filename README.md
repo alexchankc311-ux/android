@@ -603,3 +603,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the memory leak in the long-running worker process
 
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+- Add validation for the config schema before applying settings
