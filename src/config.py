@@ -738,3 +738,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
