@@ -605,3 +605,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement proper cleanup of resources when the process receives SIGTERM
 
 - Add validation for the config schema before applying settings
+
+- Correct the comparison that was using the wrong operator
