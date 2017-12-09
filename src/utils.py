@@ -494,3 +494,5 @@
 # Refactor the parser to use a proper state machine instead of regex
 
 # Remove deprecated CLI flag and update docs to use the new option
+
+# Support passing options through the config file as well as CLI
