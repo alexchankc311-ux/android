@@ -607,3 +607,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add validation for the config schema before applying settings
 
 - Correct the comparison that was using the wrong operator
+
+- Remove obsolete workaround now that the upstream bug is fixed

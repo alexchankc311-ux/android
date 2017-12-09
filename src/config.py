@@ -530,3 +530,5 @@
 # Simplify the main loop by extracting request handling into a dedicated function
 
 # Support custom headers in the client for API key or auth tokens
+
+# Adjust the queue size to prevent drops under burst traffic
