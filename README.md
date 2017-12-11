@@ -783,3 +783,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement request ID propagation for better tracing across services
 
 - Add a unit test for the edge case when the list is empty
+
+- Correct the timestamp format to use ISO 8601 for consistency
