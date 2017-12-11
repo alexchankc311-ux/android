@@ -534,3 +534,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Simplify the validation flow by reusing the same schema

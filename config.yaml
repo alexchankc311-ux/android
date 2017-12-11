@@ -470,3 +470,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Update the contributing guide with the new review process
+
+# Handle timeout gracefully and return a clear error to the caller
