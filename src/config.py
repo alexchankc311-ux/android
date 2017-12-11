@@ -740,3 +740,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Simplify the auth flow by using a single token source

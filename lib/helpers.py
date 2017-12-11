@@ -730,3 +730,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Update the changelog with the fixes included in this release

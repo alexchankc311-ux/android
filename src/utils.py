@@ -666,3 +666,5 @@
 # Support passing secrets via a separate file for security
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Clean up the commented-out code that was left from debugging
