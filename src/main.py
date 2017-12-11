@@ -490,3 +490,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Simplify the config merge logic so overrides are predictable
+
+# Update documentation to reflect the new API and usage examples

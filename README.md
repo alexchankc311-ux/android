@@ -609,3 +609,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the comparison that was using the wrong operator
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Implement fallback to default value when config key is missing
