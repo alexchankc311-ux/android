@@ -674,3 +674,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Fix the memory leak in the long-running worker process
+
+# Add validation for the config schema before applying settings

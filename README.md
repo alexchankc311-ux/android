@@ -781,3 +781,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement a simple health check endpoint for the load balancer
 
 - Implement request ID propagation for better tracing across services
+
+- Add a unit test for the edge case when the list is empty
