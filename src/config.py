@@ -532,3 +532,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Implement basic rate limiting to avoid overwhelming the downstream service
