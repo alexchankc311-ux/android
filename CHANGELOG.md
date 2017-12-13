@@ -1017,3 +1017,6 @@
 
 ## 2017-12-05
 - Implement request ID propagation for better tracing across services
+
+## 2017-12-13
+- Remove deprecated CLI flag and update docs to use the new option

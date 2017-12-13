@@ -676,3 +676,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Add validation for the config schema before applying settings
+
+# Add a note in the README about the breaking change in 2.0
