@@ -611,3 +611,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Implement fallback to default value when config key is missing
+
+- Update documentation to reflect the new API and usage examples
