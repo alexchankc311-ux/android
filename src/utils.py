@@ -670,3 +670,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Update the license file and add the new third-party notices
+
+# Add a unit test for the edge case when the list is empty

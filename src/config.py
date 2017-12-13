@@ -742,3 +742,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Simplify the auth flow by using a single token source
+
+# Handle missing optional field in the response without raising

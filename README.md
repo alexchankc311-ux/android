@@ -787,3 +787,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Improve the error recovery when the database connection is lost
+
+- Refactor the data layer to separate read and write paths
