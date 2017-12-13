@@ -734,3 +734,5 @@
 # Update the changelog with the fixes included in this release
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Fix incorrect type hint that was causing mypy to fail in CI
