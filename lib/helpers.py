@@ -736,3 +736,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Refactor config loading into a separate module for better testability
