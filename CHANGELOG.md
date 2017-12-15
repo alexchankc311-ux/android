@@ -753,3 +753,6 @@
 
 ## 2017-12-07
 - Remove the experimental feature that didn't make it into the release
+
+## 2017-12-15
+- Correct the default so it matches what the documentation says
