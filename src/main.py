@@ -494,3 +494,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Clean up the commented-out code that was left from debugging
+
+# Remove the deprecated wrapper and use the library API directly
