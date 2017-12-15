@@ -496,3 +496,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Support passing options through the config file as well as CLI
+
+# Implement a small in-memory cache for the config to avoid re-reading
