@@ -613,3 +613,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement fallback to default value when config key is missing
 
 - Update documentation to reflect the new API and usage examples
+
+- Improve performance by caching the result of the expensive lookup
