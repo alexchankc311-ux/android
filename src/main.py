@@ -496,3 +496,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Update README with installation steps and environment variable documentation
