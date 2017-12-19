@@ -672,3 +672,5 @@
 # Update the license file and add the new third-party notices
 
 # Add a unit test for the edge case when the list is empty
+
+# Support custom headers in the client for API key or auth tokens
