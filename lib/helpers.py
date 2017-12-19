@@ -538,3 +538,5 @@
 # Correct the default value for the feature flag in production
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Implement proper cleanup of resources when the process receives SIGTERM
