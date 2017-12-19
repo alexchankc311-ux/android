@@ -619,3 +619,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the build script by using the same steps for dev and prod
 
 - Remove the temporary debug endpoint before the release
+
+- Correct the timestamp format to use ISO 8601 for consistency
