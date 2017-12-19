@@ -498,3 +498,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Update README with installation steps and environment variable documentation
+
+# Implement basic rate limiting to avoid overwhelming the downstream service

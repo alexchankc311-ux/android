@@ -542,3 +542,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Clean up unused imports and fix formatting to match the project style guide
+
+# Adjust the batch size to reduce memory usage on large inputs
