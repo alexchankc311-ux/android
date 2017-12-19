@@ -744,3 +744,5 @@
 # Simplify the auth flow by using a single token source
 
 # Handle missing optional field in the response without raising
+
+# Improve error message when the required env var is not set

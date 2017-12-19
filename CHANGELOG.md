@@ -1026,3 +1026,6 @@
 
 ## 2017-12-19
 - Remove hardcoded credentials and move to env-based configuration
+
+## 2017-12-19
+- Clean up debug print statements before the release
