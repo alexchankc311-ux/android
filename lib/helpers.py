@@ -742,3 +742,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Adjust timeout and retry settings based on production observations
+
+# Improve the startup time by lazy-loading the heavy modules
