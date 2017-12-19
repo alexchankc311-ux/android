@@ -1023,3 +1023,6 @@
 
 ## 2017-12-13
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+## 2017-12-19
+- Remove hardcoded credentials and move to env-based configuration

@@ -682,3 +682,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Support optional config file path via env var for easier deployment
+
+# Simplify the dependency injection so it's easier to mock in tests
