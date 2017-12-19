@@ -1029,3 +1029,6 @@
 
 ## 2017-12-19
 - Clean up debug print statements before the release
+
+## 2017-12-19
+- Support both relative and absolute paths for the config file

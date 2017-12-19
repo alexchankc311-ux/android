@@ -738,3 +738,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Refactor config loading into a separate module for better testability
+
+# Adjust the batch size to reduce memory usage on large inputs

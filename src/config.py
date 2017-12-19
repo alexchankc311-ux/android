@@ -746,3 +746,5 @@
 # Handle missing optional field in the response without raising
 
 # Improve error message when the required env var is not set
+
+# Support passing options through the config file as well as CLI
