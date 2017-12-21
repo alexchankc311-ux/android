@@ -756,3 +756,6 @@
 
 ## 2017-12-15
 - Correct the default so it matches what the documentation says
+
+## 2017-12-21
+- Improve the startup time by lazy-loading the heavy modules
