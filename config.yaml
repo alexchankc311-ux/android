@@ -476,3 +476,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Add proper error handling for invalid config so the app doesn't crash on startup
+
+# Refactor the parser to use a proper state machine instead of regex

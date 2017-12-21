@@ -548,3 +548,5 @@
 # Handle the case when the external service returns an empty list
 
 # Remove the temporary debug endpoint before the release
+
+# Handle the duplicate key case by merging the values instead of failing
