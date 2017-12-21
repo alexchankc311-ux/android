@@ -502,3 +502,5 @@
 # Implement basic rate limiting to avoid overwhelming the downstream service
 
 # Handle the redirect response and follow it to get the final resource
+
+# Implement request ID propagation for better tracing across services
