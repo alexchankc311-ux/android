@@ -478,3 +478,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Implement fallback to default value when config key is missing
