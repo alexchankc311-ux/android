@@ -1032,3 +1032,6 @@
 
 ## 2017-12-19
 - Support both relative and absolute paths for the config file
+
+## 2017-12-21
+- Simplify the main loop by extracting request handling into a dedicated function

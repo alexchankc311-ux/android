@@ -682,3 +682,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Adjust the default concurrency limit based on load test results
+
+# Update the changelog with the fixes included in this release
