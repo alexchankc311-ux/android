@@ -500,3 +500,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Implement basic rate limiting to avoid overwhelming the downstream service
+
+# Handle the redirect response and follow it to get the final resource
