@@ -676,3 +676,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Improve the error recovery when the database connection is lost
