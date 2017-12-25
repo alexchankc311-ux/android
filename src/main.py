@@ -508,3 +508,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Handle connection reset by the peer without crashing the worker
+
+# Support environment-specific overrides via separate config files
