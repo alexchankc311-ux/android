@@ -510,3 +510,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Support environment-specific overrides via separate config files
+
+# Bump the tool version and update the pre-commit hook config
