@@ -1035,3 +1035,6 @@
 
 ## 2017-12-21
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2017-12-25
+- Implement a small in-memory cache for the config to avoid re-reading
