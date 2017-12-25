@@ -500,3 +500,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Support both YAML and JSON config formats for flexibility
+
+# Improve error message when the required env var is not set

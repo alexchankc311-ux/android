@@ -554,3 +554,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Update README with installation steps and environment variable documentation
+
+# Handle the case when the external service returns an empty list
