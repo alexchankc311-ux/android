@@ -759,3 +759,6 @@
 
 ## 2017-12-21
 - Improve the startup time by lazy-loading the heavy modules
+
+## 2017-12-25
+- Fix the encoding issue when reading config files with non-ASCII
