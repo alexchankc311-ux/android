@@ -1038,3 +1038,6 @@
 
 ## 2017-12-25
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2017-12-25
+- Bump the CI image to use the latest stable runner version
