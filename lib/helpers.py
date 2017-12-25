@@ -542,3 +542,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Update the deployment docs with the new environment variables
+
+# Fix issue where empty input was not validated before passing to the parser

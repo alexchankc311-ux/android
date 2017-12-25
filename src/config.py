@@ -552,3 +552,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Clean up the TODO comments that were already addressed
+
+# Update README with installation steps and environment variable documentation
