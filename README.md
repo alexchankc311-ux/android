@@ -791,3 +791,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the data layer to separate read and write paths
 
 - Update dependencies and resolve compatibility warning from pytest
+
+- Fix the ordering of middleware so auth runs before the handler
