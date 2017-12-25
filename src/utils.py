@@ -678,3 +678,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Improve the error recovery when the database connection is lost
+
+# Handle the partial write case and retry the remaining bytes

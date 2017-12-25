@@ -746,3 +746,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Support passing options through the config file as well as CLI
+
+# Remove the unused parameter that was left from an old refactor
