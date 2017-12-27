@@ -762,3 +762,6 @@
 
 ## 2017-12-25
 - Fix the encoding issue when reading config files with non-ASCII
+
+## 2017-12-27
+- Update the license file and add the new third-party notices

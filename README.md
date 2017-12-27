@@ -623,3 +623,5 @@ It helps others discover the project and motivates us to keep improving.
 - Correct the timestamp format to use ISO 8601 for consistency
 
 - Clean up the formatting and run the linter on the changed files
+
+- Adjust the batch size to reduce memory usage on large inputs
