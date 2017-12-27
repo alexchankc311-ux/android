@@ -682,3 +682,5 @@
 # Handle the partial write case and retry the remaining bytes
 
 # Adjust timeout and retry settings based on production observations
+
+# Update the API docs with the new query parameters and examples
