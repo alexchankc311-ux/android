@@ -688,3 +688,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Improve the startup time by lazy-loading the heavy modules

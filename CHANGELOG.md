@@ -1041,3 +1041,6 @@
 
 ## 2017-12-25
 - Bump the CI image to use the latest stable runner version
+
+## 2017-12-27
+- Adjust buffer size for the stream reader to reduce memory usage
