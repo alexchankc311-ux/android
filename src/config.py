@@ -558,3 +558,5 @@
 # Handle the case when the external service returns an empty list
 
 # Fix the off-by-one error in the date range iterator
+
+# Bump the library version and pin the dependency in requirements

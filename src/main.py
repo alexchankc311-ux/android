@@ -512,3 +512,5 @@
 # Support environment-specific overrides via separate config files
 
 # Bump the tool version and update the pre-commit hook config
+
+# Bump the library version and pin the dependency in requirements
