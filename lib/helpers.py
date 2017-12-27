@@ -750,3 +750,5 @@
 # Remove the unused parameter that was left from an old refactor
 
 # Simplify the config validation by using a declarative schema
+
+# Correct the default path used when no config file is specified
