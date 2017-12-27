@@ -748,3 +748,5 @@
 # Support passing options through the config file as well as CLI
 
 # Remove the unused parameter that was left from an old refactor
+
+# Simplify the config validation by using a declarative schema

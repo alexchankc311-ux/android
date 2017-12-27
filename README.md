@@ -793,3 +793,5 @@ It helps others discover the project and motivates us to keep improving.
 - Update dependencies and resolve compatibility warning from pytest
 
 - Fix the ordering of middleware so auth runs before the handler
+
+- Bump the dependency to fix the compatibility issue with Python 3.12
