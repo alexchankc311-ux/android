@@ -795,3 +795,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix the ordering of middleware so auth runs before the handler
 
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+- Remove the feature flag now that the feature is fully rolled out

@@ -748,3 +748,5 @@
 # Improve error message when the required env var is not set
 
 # Support passing options through the config file as well as CLI
+
+# Update README with installation steps and environment variable documentation
