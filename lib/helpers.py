@@ -546,3 +546,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Adjust the default concurrency limit based on load test results
+
+# Fix the off-by-one error in the date range iterator

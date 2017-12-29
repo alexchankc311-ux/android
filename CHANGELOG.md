@@ -768,3 +768,6 @@
 
 ## 2017-12-29
 - Remove obsolete workaround now that the upstream bug is fixed
+
+## 2017-12-29
+- Bump the dependency to fix the compatibility issue with Python 3.12
