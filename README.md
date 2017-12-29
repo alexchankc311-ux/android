@@ -797,3 +797,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the dependency to fix the compatibility issue with Python 3.12
 
 - Remove the feature flag now that the feature is fully rolled out
+
+- Adjust buffer size for the stream reader to reduce memory usage
