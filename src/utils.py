@@ -684,3 +684,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Update the API docs with the new query parameters and examples
+
+# Handle connection reset by the peer without crashing the worker
