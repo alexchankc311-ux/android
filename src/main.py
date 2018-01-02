@@ -514,3 +514,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Bump the library version and pin the dependency in requirements
+
+# Adjust the threshold so we only log when it's actually an issue

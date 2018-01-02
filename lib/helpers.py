@@ -548,3 +548,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Fix the off-by-one error in the date range iterator
+
+# Support both YAML and JSON config formats for flexibility

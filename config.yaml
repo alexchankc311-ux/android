@@ -486,3 +486,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Handle the redirect response and follow it to get the final resource
+
+# Adjust the threshold so we only log when it's actually an issue
