@@ -752,3 +752,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Handle the case when the config file exists but is not readable
+
+# Clean up the deprecated alias and point callers to the new name
