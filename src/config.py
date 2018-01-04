@@ -750,3 +750,5 @@
 # Support passing options through the config file as well as CLI
 
 # Update README with installation steps and environment variable documentation
+
+# Handle the case when the config file exists but is not readable

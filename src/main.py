@@ -694,3 +694,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Correct typo in the error message shown when validation fails
+
+# Remove obsolete workaround now that the upstream bug is fixed
