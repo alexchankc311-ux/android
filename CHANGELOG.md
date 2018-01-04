@@ -1044,3 +1044,6 @@
 
 ## 2017-12-27
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2018-01-04
+- Correct the default so it matches what the documentation says

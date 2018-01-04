@@ -696,3 +696,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Update documentation to reflect the new API and usage examples
+
+# Adjust the threshold so we only log when it's actually an issue
