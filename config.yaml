@@ -488,3 +488,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Improve error message when the required env var is not set
