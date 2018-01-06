@@ -560,3 +560,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Bump the library version and pin the dependency in requirements
+
+# Support both relative and absolute paths for the config file
