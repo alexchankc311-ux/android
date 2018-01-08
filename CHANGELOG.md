@@ -771,3 +771,6 @@
 
 ## 2017-12-29
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2018-01-08
+- Add validation for the config schema before applying settings
