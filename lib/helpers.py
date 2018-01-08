@@ -758,3 +758,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Fix the off-by-one error in the date range iterator
+
+# Remove the unused parameter that was left from an old refactor
