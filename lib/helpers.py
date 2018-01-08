@@ -554,3 +554,5 @@
 # Refactor config loading into a separate module for better testability
 
 # Update documentation to reflect the new API and usage examples
+
+# Simplify error messages so they are actionable for the end user
