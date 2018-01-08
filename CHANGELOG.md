@@ -1047,3 +1047,6 @@
 
 ## 2018-01-04
 - Correct the default so it matches what the documentation says
+
+## 2018-01-08
+- Support config reload without restart via SIGHUP or file watch
