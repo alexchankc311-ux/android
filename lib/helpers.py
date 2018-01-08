@@ -552,3 +552,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Refactor config loading into a separate module for better testability
+
+# Update documentation to reflect the new API and usage examples
