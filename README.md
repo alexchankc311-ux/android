@@ -801,3 +801,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Bump dependency to get the security fix for the reported CVE
+
+- Bump minimum Python version to 3.10 and update type hints accordingly
