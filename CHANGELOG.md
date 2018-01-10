@@ -1050,3 +1050,6 @@
 
 ## 2018-01-08
 - Support config reload without restart via SIGHUP or file watch
+
+## 2018-01-10
+- Update README with installation steps and environment variable documentation
