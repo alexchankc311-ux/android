@@ -764,3 +764,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Handle edge case when the response body is empty but status is 200
+
+# Refactor the helper to accept an optional callback for progress
