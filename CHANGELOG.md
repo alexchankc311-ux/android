@@ -1053,3 +1053,6 @@
 
 ## 2018-01-10
 - Update README with installation steps and environment variable documentation
+
+## 2018-01-12
+- Handle the redirect response and follow it to get the final resource
