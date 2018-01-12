@@ -774,3 +774,6 @@
 
 ## 2018-01-08
 - Add validation for the config schema before applying settings
+
+## 2018-01-12
+- Clean up duplicate logic between the sync and async code paths
