@@ -686,3 +686,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Handle connection reset by the peer without crashing the worker
+
+# Update the contributing guide with the new review process
