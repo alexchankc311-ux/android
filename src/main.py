@@ -698,3 +698,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Fix the test that was flaky due to reliance on system time
+
+# Update the API docs with the new query parameters and examples
