@@ -1056,3 +1056,6 @@
 
 ## 2018-01-12
 - Handle the redirect response and follow it to get the final resource
+
+## 2018-01-14
+- Simplify the main loop by extracting request handling into a dedicated function

@@ -768,3 +768,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Correct the logic that determined whether to use cache or not
+
+# Update README with installation steps and environment variable documentation
