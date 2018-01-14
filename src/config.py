@@ -754,3 +754,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Clean up the deprecated alias and point callers to the new name
+
+# Remove hardcoded credentials and move to env-based configuration

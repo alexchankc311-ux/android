@@ -1059,3 +1059,6 @@
 
 ## 2018-01-14
 - Simplify the main loop by extracting request handling into a dedicated function
+
+## 2018-01-14
+- Simplify the validation flow by reusing the same schema
