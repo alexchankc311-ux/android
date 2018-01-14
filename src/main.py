@@ -520,3 +520,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Support config reload without restart via SIGHUP or file watch

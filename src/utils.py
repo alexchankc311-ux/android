@@ -508,3 +508,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Refactor the client to use async context manager for the session
+
+# Refactor the client to use async context manager for the session
