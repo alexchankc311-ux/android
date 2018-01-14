@@ -560,3 +560,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Correct the formula used for calculating the backoff delay
+
+# Refactor the helper to accept an optional callback for progress

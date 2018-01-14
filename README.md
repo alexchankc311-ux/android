@@ -625,3 +625,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the formatting and run the linter on the changed files
 
 - Adjust the batch size to reduce memory usage on large inputs
+
+- Clean up the formatting and run the linter on the changed files
