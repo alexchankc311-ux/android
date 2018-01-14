@@ -803,3 +803,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump dependency to get the security fix for the reported CVE
 
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+- Adjust the threshold so we only log when it's actually an issue
