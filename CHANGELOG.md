@@ -777,3 +777,6 @@
 
 ## 2018-01-12
 - Clean up duplicate logic between the sync and async code paths
+
+## 2018-01-16
+- Clean up the test fixtures and move shared data to a single file
