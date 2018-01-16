@@ -496,3 +496,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Bump the version and tag the release in the repo
+
+# Simplify the main loop by extracting request handling into a dedicated function
