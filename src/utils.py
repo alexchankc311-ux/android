@@ -688,3 +688,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Update the contributing guide with the new review process
+
+# Add validation for the config schema before applying settings

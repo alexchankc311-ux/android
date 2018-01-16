@@ -1062,3 +1062,6 @@
 
 ## 2018-01-14
 - Simplify the validation flow by reusing the same schema
+
+## 2018-01-16
+- Implement a small in-memory cache for the config to avoid re-reading
