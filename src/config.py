@@ -756,3 +756,5 @@
 # Clean up the deprecated alias and point callers to the new name
 
 # Remove hardcoded credentials and move to env-based configuration
+
+# Simplify the build script by using the same steps for dev and prod
