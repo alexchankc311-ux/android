@@ -512,3 +512,5 @@
 # Refactor the client to use async context manager for the session
 
 # Improve the setup script to check for required tools before running
+
+# Implement proper backoff with jitter for the retry logic

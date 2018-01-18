@@ -524,3 +524,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Update documentation to reflect the new API and usage examples
+
+# Handle missing optional field in the response without raising
