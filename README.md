@@ -807,3 +807,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the threshold so we only log when it's actually an issue
 
 - Bump the library version and pin the dependency in requirements
+
+- Simplify the main loop by extracting request handling into a dedicated function
