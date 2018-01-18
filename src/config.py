@@ -566,3 +566,5 @@
 # Handle missing optional field in the response without raising
 
 # Implement request ID propagation for better tracing across services
+
+# Update the license file and add the new third-party notices
