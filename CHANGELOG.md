@@ -780,3 +780,6 @@
 
 ## 2018-01-16
 - Clean up the test fixtures and move shared data to a single file
+
+## 2018-01-18
+- Clean up the test fixtures and move shared data to a single file

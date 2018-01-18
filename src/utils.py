@@ -510,3 +510,5 @@
 # Refactor the client to use async context manager for the session
 
 # Refactor the client to use async context manager for the session
+
+# Improve the setup script to check for required tools before running
