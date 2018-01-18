@@ -522,3 +522,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Update documentation to reflect the new API and usage examples

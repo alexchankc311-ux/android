@@ -564,3 +564,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Implement a simple health check endpoint for the load balancer
+
+# Bump dependency to get the security fix for the reported CVE
