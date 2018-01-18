@@ -566,3 +566,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Fix incorrect type hint that was causing mypy to fail in CI
