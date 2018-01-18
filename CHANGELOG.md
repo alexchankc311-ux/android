@@ -1065,3 +1065,6 @@
 
 ## 2018-01-16
 - Implement a small in-memory cache for the config to avoid re-reading
+
+## 2018-01-18
+- Clean up unused imports and fix formatting to match the project style guide

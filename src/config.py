@@ -758,3 +758,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Bump minimum Python version to 3.10 and update type hints accordingly
