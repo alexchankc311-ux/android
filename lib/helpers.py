@@ -568,3 +568,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Bump the Docker base image to get the latest security patches
