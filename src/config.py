@@ -568,3 +568,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Update the license file and add the new third-party notices
+
+# Support custom headers in the client for API key or auth tokens

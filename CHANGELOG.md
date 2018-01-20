@@ -786,3 +786,6 @@
 
 ## 2018-01-18
 - Correct typo in the error message shown when validation fails
+
+## 2018-01-20
+- Add a comment explaining why we disable the linter on this line
