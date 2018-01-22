@@ -570,3 +570,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Bump the Docker base image to get the latest security patches
+
+# Update the license file and add the new third-party notices

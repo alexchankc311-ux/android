@@ -570,3 +570,5 @@
 # Update the license file and add the new third-party notices
 
 # Support custom headers in the client for API key or auth tokens
+
+# Bump the Docker base image to get the latest security patches
