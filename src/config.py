@@ -760,3 +760,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Bump minimum Python version to 3.10 and update type hints accordingly
+
+# Adjust the threshold so we only log when it's actually an issue
