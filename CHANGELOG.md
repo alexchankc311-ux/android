@@ -789,3 +789,6 @@
 
 ## 2018-01-20
 - Add a comment explaining why we disable the linter on this line
+
+## 2018-01-26
+- Adjust the pool size to match the actual concurrency we need

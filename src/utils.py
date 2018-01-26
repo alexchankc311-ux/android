@@ -514,3 +514,5 @@
 # Improve the setup script to check for required tools before running
 
 # Implement proper backoff with jitter for the retry logic
+
+# Improve performance by caching the result of the expensive lookup
