@@ -526,3 +526,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Handle missing optional field in the response without raising
+
+# Remove the experimental feature that didn't make it into the release
