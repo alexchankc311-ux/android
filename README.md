@@ -809,3 +809,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the library version and pin the dependency in requirements
 
 - Simplify the main loop by extracting request handling into a dedicated function
+
+- Simplify the validation flow by reusing the same schema
