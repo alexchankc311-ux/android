@@ -718,3 +718,5 @@
 # Simplify the auth flow by using a single token source
 
 # Simplify the validation flow by reusing the same schema
+
+# Handle edge case when the response body is empty but status is 200

@@ -762,3 +762,5 @@
 # Bump minimum Python version to 3.10 and update type hints accordingly
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Fix the memory leak in the long-running worker process
