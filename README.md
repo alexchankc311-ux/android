@@ -631,3 +631,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the setup script to check for required tools before running
 
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+- Adjust the pool size to match the actual concurrency we need
