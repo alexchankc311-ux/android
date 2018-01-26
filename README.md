@@ -629,3 +629,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the formatting and run the linter on the changed files
 
 - Improve the setup script to check for required tools before running
+
+- Bump the dependency to fix the compatibility issue with Python 3.12
