@@ -516,3 +516,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Improve performance by caching the result of the expensive lookup
+
+# Fix issue where empty input was not validated before passing to the parser
