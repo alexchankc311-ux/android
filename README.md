@@ -633,3 +633,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump the dependency to fix the compatibility issue with Python 3.12
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Simplify the dependency injection so it's easier to mock in tests
