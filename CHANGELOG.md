@@ -792,3 +792,6 @@
 
 ## 2018-01-26
 - Adjust the pool size to match the actual concurrency we need
+
+## 2018-01-30
+- Simplify the config validation by using a declarative schema
