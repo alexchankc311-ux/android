@@ -637,3 +637,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the dependency injection so it's easier to mock in tests
 
 - Improve the CLI help text so it's clear how to use each option
+
+- Add validation for the config schema before applying settings
