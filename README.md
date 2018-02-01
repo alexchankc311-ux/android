@@ -635,3 +635,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust the pool size to match the actual concurrency we need
 
 - Simplify the dependency injection so it's easier to mock in tests
+
+- Improve the CLI help text so it's clear how to use each option

@@ -578,3 +578,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Handle the case when the config file exists but is not readable
+
+# Bump the version and tag the release in the repo
