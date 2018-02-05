@@ -795,3 +795,6 @@
 
 ## 2018-01-30
 - Simplify the config validation by using a declarative schema
+
+## 2018-02-05
+- Clean up the TODO comments that were already addressed

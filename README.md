@@ -641,3 +641,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add validation for the config schema before applying settings
 
 - Fix incorrect type hint that was causing mypy to fail in CI
+
+- Support environment-specific overrides via separate config files
