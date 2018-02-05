@@ -1071,3 +1071,6 @@
 
 ## 2018-02-05
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2018-02-05
+- Simplify the validation flow by reusing the same schema
