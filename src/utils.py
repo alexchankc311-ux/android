@@ -518,3 +518,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Correct the formula used for calculating the backoff delay

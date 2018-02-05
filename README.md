@@ -639,3 +639,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve the CLI help text so it's clear how to use each option
 
 - Add validation for the config schema before applying settings
+
+- Fix incorrect type hint that was causing mypy to fail in CI
