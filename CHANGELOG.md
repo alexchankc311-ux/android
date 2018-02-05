@@ -798,3 +798,6 @@
 
 ## 2018-02-05
 - Clean up the TODO comments that were already addressed
+
+## 2018-02-05
+- Update dependencies and resolve compatibility warning from pytest
