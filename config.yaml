@@ -720,3 +720,5 @@
 # Simplify the validation flow by reusing the same schema
 
 # Handle edge case when the response body is empty but status is 200
+
+# Refactor error handling to use a custom exception hierarchy
