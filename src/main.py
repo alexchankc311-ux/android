@@ -704,3 +704,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Clean up the TODO comments that were already addressed
+
+# Fix bug where the parser would hang on malformed input

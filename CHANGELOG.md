@@ -1068,3 +1068,6 @@
 
 ## 2018-01-18
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2018-02-05
+- Add a smoke test that runs in CI to catch obvious regressions

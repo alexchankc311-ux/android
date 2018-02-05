@@ -811,3 +811,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the main loop by extracting request handling into a dedicated function
 
 - Simplify the validation flow by reusing the same schema
+
+- Refactor the parser to use a proper state machine instead of regex
