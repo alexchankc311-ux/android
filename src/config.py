@@ -766,3 +766,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Simplify the auth flow by using a single token source
+
+# Adjust buffer size for the stream reader to reduce memory usage
