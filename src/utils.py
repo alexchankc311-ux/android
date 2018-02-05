@@ -694,3 +694,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Handle connection reset by the peer without crashing the worker
