@@ -582,3 +582,5 @@
 # Bump the version and tag the release in the repo
 
 # Bump version to 1.2.0 and add changelog entry for the new features
+
+# Clean up the TODO comments that were already addressed
