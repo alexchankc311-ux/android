@@ -522,3 +522,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Correct the logic that determined whether to use cache or not
+
+# Adjust the batch size to reduce memory usage on large inputs
