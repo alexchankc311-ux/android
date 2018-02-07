@@ -1074,3 +1074,6 @@
 
 ## 2018-02-05
 - Simplify the validation flow by reusing the same schema
+
+## 2018-02-07
+- Update README with installation steps and environment variable documentation
