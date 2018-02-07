@@ -772,3 +772,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Remove the unused parameter that was left from an old refactor
