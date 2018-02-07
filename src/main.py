@@ -706,3 +706,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Fix bug where the parser would hang on malformed input
+
+# Fix race condition in the cache that could return stale data under load

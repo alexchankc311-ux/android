@@ -1077,3 +1077,6 @@
 
 ## 2018-02-07
 - Update README with installation steps and environment variable documentation
+
+## 2018-02-07
+- Clean up duplicate logic between the sync and async code paths
