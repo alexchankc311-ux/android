@@ -643,3 +643,5 @@ It helps others discover the project and motivates us to keep improving.
 - Fix incorrect type hint that was causing mypy to fail in CI
 
 - Support environment-specific overrides via separate config files
+
+- Bump version to 1.2.0 and add changelog entry for the new features
