@@ -770,3 +770,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Simplify the config merge logic so overrides are predictable
+
+# Adjust the pool size to match the actual concurrency we need

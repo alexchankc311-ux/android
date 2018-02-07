@@ -815,3 +815,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor the parser to use a proper state machine instead of regex
 
 - Handle the partial write case and retry the remaining bytes
+
+- Fix the encoding issue when reading config files with non-ASCII

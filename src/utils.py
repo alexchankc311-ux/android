@@ -696,3 +696,5 @@
 # Improve the startup time by lazy-loading the heavy modules
 
 # Handle connection reset by the peer without crashing the worker
+
+# Update dependencies and resolve compatibility warning from pytest
