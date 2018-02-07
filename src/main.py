@@ -534,3 +534,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Simplify the auth flow by using a single token source
