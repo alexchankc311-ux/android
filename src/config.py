@@ -768,3 +768,5 @@
 # Simplify the auth flow by using a single token source
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Simplify the config merge logic so overrides are predictable

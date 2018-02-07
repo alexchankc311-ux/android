@@ -772,3 +772,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Simplify the validation flow by reusing the same schema
+
+# Update the changelog with the fixes included in this release

@@ -813,3 +813,5 @@ It helps others discover the project and motivates us to keep improving.
 - Simplify the validation flow by reusing the same schema
 
 - Refactor the parser to use a proper state machine instead of regex
+
+- Handle the partial write case and retry the remaining bytes
