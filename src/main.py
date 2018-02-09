@@ -708,3 +708,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Fix race condition in the cache that could return stale data under load
+
+# Implement a small in-memory cache for the config to avoid re-reading

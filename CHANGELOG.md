@@ -1080,3 +1080,6 @@
 
 ## 2018-02-07
 - Clean up duplicate logic between the sync and async code paths
+
+## 2018-02-09
+- Simplify error messages so they are actionable for the end user
