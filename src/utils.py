@@ -698,3 +698,5 @@
 # Handle connection reset by the peer without crashing the worker
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Implement a simple metrics endpoint for Prometheus scraping
