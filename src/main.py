@@ -710,3 +710,5 @@
 # Fix race condition in the cache that could return stale data under load
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Simplify the CLI by merging the two similar subcommands into one
