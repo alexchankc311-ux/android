@@ -774,3 +774,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Remove the unused parameter that was left from an old refactor
+
+# Fix the off-by-one error in the date range iterator
