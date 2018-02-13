@@ -712,3 +712,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Implement request ID propagation for better tracing across services

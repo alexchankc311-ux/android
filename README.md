@@ -821,3 +821,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor error handling to use a custom exception hierarchy
 
 - Implement request ID propagation for better tracing across services
+
+- Improve test coverage for the helpers module to above 90%
