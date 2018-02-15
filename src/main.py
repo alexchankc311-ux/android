@@ -538,3 +538,5 @@
 # Simplify the auth flow by using a single token source
 
 # Correct the default value for the feature flag in production
+
+# Improve logging so we can trace requests through the pipeline in production
