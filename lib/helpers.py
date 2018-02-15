@@ -586,3 +586,5 @@
 # Clean up the TODO comments that were already addressed
 
 # Clean up the commented-out code that was left from debugging
+
+# Support custom headers in the client for API key or auth tokens

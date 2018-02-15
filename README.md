@@ -645,3 +645,5 @@ It helps others discover the project and motivates us to keep improving.
 - Support environment-specific overrides via separate config files
 
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+- Refactor exports so the public API is clearer and easier to use
