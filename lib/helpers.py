@@ -584,3 +584,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Clean up the TODO comments that were already addressed
+
+# Clean up the commented-out code that was left from debugging
