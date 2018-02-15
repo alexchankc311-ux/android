@@ -1083,3 +1083,6 @@
 
 ## 2018-02-09
 - Simplify error messages so they are actionable for the end user
+
+## 2018-02-15
+- Adjust log level for noisy messages that were filling the logs
