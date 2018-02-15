@@ -528,3 +528,5 @@
 # Clean up leftover code from the previous implementation
 
 # Handle the case when the config file exists but is not readable
+
+# Correct the formula used for calculating the backoff delay

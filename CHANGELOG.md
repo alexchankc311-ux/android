@@ -801,3 +801,6 @@
 
 ## 2018-02-05
 - Update dependencies and resolve compatibility warning from pytest
+
+## 2018-02-15
+- Clean up the commented-out code that was left from debugging
