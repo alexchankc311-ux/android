@@ -536,3 +536,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Simplify the auth flow by using a single token source
+
+# Correct the default value for the feature flag in production
