@@ -706,3 +706,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Support both YAML and JSON config formats for flexibility
+
+# Fix issue where empty input was not validated before passing to the parser

@@ -823,3 +823,5 @@ It helps others discover the project and motivates us to keep improving.
 - Implement request ID propagation for better tracing across services
 
 - Improve test coverage for the helpers module to above 90%
+
+- Remove the deprecated wrapper and use the library API directly
