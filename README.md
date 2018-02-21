@@ -647,3 +647,5 @@ It helps others discover the project and motivates us to keep improving.
 - Bump version to 1.2.0 and add changelog entry for the new features
 
 - Refactor exports so the public API is clearer and easier to use
+
+- Clean up the commented-out code that was left from debugging
