@@ -776,3 +776,5 @@
 # Update the changelog with the fixes included in this release
 
 # Refactor the client to use async context manager for the session
+
+# Fix incorrect type hint that was causing mypy to fail in CI
