@@ -804,3 +804,6 @@
 
 ## 2018-02-15
 - Clean up the commented-out code that was left from debugging
+
+## 2018-02-23
+- Implement a simple metrics endpoint for Prometheus scraping
