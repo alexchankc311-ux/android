@@ -778,3 +778,5 @@
 # Refactor the client to use async context manager for the session
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Improve performance by caching the result of the expensive lookup

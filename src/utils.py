@@ -712,3 +712,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Update README with installation steps and environment variable documentation
+
+# Correct the formula used for calculating the backoff delay

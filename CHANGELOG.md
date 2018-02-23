@@ -1086,3 +1086,6 @@
 
 ## 2018-02-15
 - Adjust log level for noisy messages that were filling the logs
+
+## 2018-02-23
+- Fix issue where empty input was not validated before passing to the parser
