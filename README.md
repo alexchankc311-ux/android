@@ -649,3 +649,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor exports so the public API is clearer and easier to use
 
 - Clean up the commented-out code that was left from debugging
+
+- Clean up the formatting and run the linter on the changed files

@@ -540,3 +540,5 @@
 # Correct the default value for the feature flag in production
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Remove the feature flag now that the feature is fully rolled out
