@@ -586,3 +586,5 @@
 # Correct the logic that determined whether to use cache or not
 
 # Refactor utils to use a single source of truth for default values
+
+# Improve error message when the required env var is not set
