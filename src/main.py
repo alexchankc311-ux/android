@@ -544,3 +544,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Handle the redirect response and follow it to get the final resource
+
+# Bump dependency to get the security fix for the reported CVE
