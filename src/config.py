@@ -588,3 +588,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Improve error message when the required env var is not set
+
+# Adjust buffer size for the stream reader to reduce memory usage

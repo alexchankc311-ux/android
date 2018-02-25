@@ -542,3 +542,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Handle the redirect response and follow it to get the final resource

@@ -807,3 +807,6 @@
 
 ## 2018-02-23
 - Implement a simple metrics endpoint for Prometheus scraping
+
+## 2018-02-25
+- Implement proper backoff with jitter for the retry logic
