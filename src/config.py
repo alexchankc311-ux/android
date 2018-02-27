@@ -778,3 +778,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Update the changelog with the fixes included in this release
+
+# Clean up duplicate logic between the sync and async code paths
