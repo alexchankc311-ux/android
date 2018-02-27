@@ -714,3 +714,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Correct the formula used for calculating the backoff delay
+
+# Improve test coverage for the helpers module to above 90%
