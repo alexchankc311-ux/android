@@ -810,3 +810,6 @@
 
 ## 2018-02-25
 - Implement proper backoff with jitter for the retry logic
+
+## 2018-02-27
+- Clean up unused imports and fix formatting to match the project style guide
