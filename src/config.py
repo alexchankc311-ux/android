@@ -590,3 +590,5 @@
 # Improve error message when the required env var is not set
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Bump the library version and pin the dependency in requirements
