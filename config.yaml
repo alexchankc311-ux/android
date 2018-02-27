@@ -512,3 +512,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Refactor the helper to accept an optional callback for progress
+
+# Support config reload without restart via SIGHUP or file watch

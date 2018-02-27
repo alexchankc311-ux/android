@@ -546,3 +546,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Update the license file and add the new third-party notices
