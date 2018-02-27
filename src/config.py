@@ -780,3 +780,5 @@
 # Update the changelog with the fixes included in this release
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Correct the formula used for calculating the backoff delay

@@ -825,3 +825,5 @@ It helps others discover the project and motivates us to keep improving.
 - Improve test coverage for the helpers module to above 90%
 
 - Remove the deprecated wrapper and use the library API directly
+
+- Refactor the data layer to separate read and write paths
