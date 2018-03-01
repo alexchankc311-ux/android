@@ -592,3 +592,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Bump the library version and pin the dependency in requirements
+
+# Update the contributing guide with the new review process
