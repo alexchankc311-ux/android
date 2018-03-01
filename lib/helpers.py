@@ -588,3 +588,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Support custom headers in the client for API key or auth tokens
+
+# Remove the temporary debug endpoint before the release
