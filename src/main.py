@@ -722,3 +722,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Improve test coverage for the helpers module to above 90%
+
+# Simplify the main loop by extracting request handling into a dedicated function
