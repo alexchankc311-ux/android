@@ -1089,3 +1089,6 @@
 
 ## 2018-02-23
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2018-03-05
+- Correct the docstring to match the actual behavior of the function

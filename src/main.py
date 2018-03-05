@@ -724,3 +724,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Simplify the main loop by extracting request handling into a dedicated function
+
+# Remove deprecated CLI flag and update docs to use the new option
