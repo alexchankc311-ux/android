@@ -722,3 +722,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Handle the redirect response and follow it to get the final resource
+
+# Implement proper cleanup of resources when the process receives SIGTERM
