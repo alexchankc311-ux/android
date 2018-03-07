@@ -590,3 +590,5 @@
 # Support custom headers in the client for API key or auth tokens
 
 # Remove the temporary debug endpoint before the release
+
+# Improve logging so we can trace requests through the pipeline in production

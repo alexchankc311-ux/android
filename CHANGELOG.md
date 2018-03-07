@@ -816,3 +816,6 @@
 
 ## 2018-03-07
 - Update the API docs with the new query parameters and examples
+
+## 2018-03-07
+- Adjust the pool size to match the actual concurrency we need
