@@ -548,3 +548,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Update the license file and add the new third-party notices
+
+# Fix the memory leak in the long-running worker process

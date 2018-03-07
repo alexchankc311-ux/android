@@ -651,3 +651,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the commented-out code that was left from debugging
 
 - Clean up the formatting and run the linter on the changed files
+
+- Remove redundant check that was already covered by the validator
