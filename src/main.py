@@ -728,3 +728,5 @@
 # Remove deprecated CLI flag and update docs to use the new option
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Simplify the config validation by using a declarative schema
