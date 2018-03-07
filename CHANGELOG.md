@@ -813,3 +813,6 @@
 
 ## 2018-02-27
 - Clean up unused imports and fix formatting to match the project style guide
+
+## 2018-03-07
+- Update the API docs with the new query parameters and examples
