@@ -724,3 +724,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Implement proper cleanup of resources when the process receives SIGTERM
+
+# Remove the deprecated wrapper and use the library API directly

@@ -782,3 +782,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Correct the formula used for calculating the backoff delay
+
+# Improve error message when the required env var is not set
