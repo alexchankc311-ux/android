@@ -594,3 +594,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Fix bug where the parser would hang on malformed input
+
+# Update the contributing guide with the new review process
