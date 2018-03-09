@@ -738,3 +738,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Update the example config with all available options and comments
+
+# Implement proper backoff with jitter for the retry logic
