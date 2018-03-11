@@ -1092,3 +1092,6 @@
 
 ## 2018-03-05
 - Correct the docstring to match the actual behavior of the function
+
+## 2018-03-11
+- Bump the Docker base image to get the latest security patches
