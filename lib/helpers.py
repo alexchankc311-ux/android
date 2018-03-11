@@ -784,3 +784,5 @@
 # Improve error message when the required env var is not set
 
 # Update the deployment docs with the new environment variables
+
+# Update the API docs with the new query parameters and examples
