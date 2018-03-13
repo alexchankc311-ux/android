@@ -784,3 +784,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Improve error message when the required env var is not set
+
+# Implement proper backoff with jitter for the retry logic
