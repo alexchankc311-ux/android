@@ -740,3 +740,5 @@
 # Update the example config with all available options and comments
 
 # Implement proper backoff with jitter for the retry logic
+
+# Support both relative and absolute paths for the config file

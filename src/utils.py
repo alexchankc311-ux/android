@@ -726,3 +726,5 @@
 # Implement proper cleanup of resources when the process receives SIGTERM
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Refactor the client to use async context manager for the session

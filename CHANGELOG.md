@@ -1098,3 +1098,6 @@
 
 ## 2018-03-13
 - Remove the temporary debug endpoint before the release
+
+## 2018-03-13
+- Fix the ordering of middleware so auth runs before the handler
