@@ -653,3 +653,5 @@ It helps others discover the project and motivates us to keep improving.
 - Clean up the formatting and run the linter on the changed files
 
 - Remove redundant check that was already covered by the validator
+
+- Implement retry logic for the API client when the remote returns 5xx
