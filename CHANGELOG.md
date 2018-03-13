@@ -819,3 +819,6 @@
 
 ## 2018-03-07
 - Adjust the pool size to match the actual concurrency we need
+
+## 2018-03-13
+- Fix the ordering of middleware so auth runs before the handler
