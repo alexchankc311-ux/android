@@ -596,3 +596,5 @@
 # Fix bug where the parser would hang on malformed input
 
 # Update the contributing guide with the new review process
+
+# Add integration tests for the new export endpoint
