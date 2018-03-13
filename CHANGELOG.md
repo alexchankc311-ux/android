@@ -1095,3 +1095,6 @@
 
 ## 2018-03-11
 - Bump the Docker base image to get the latest security patches
+
+## 2018-03-13
+- Remove the temporary debug endpoint before the release

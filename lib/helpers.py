@@ -786,3 +786,5 @@
 # Update the deployment docs with the new environment variables
 
 # Update the API docs with the new query parameters and examples
+
+# Simplify error messages so they are actionable for the end user
