@@ -655,3 +655,5 @@ It helps others discover the project and motivates us to keep improving.
 - Remove redundant check that was already covered by the validator
 
 - Implement retry logic for the API client when the remote returns 5xx
+
+- Correct typo in the error message shown when validation fails

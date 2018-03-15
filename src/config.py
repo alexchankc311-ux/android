@@ -602,3 +602,5 @@
 # Correct typo in the error message shown when validation fails
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Implement a simple metrics endpoint for Prometheus scraping
