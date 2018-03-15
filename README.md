@@ -831,3 +831,5 @@ It helps others discover the project and motivates us to keep improving.
 - Refactor exports so the public API is clearer and easier to use
 
 - Adjust timeout and retry settings based on production observations
+
+- Add a unit test for the edge case when the list is empty

@@ -790,3 +790,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Update the contributing guide with the new review process
+
+# Bump the library version and pin the dependency in requirements
