@@ -1107,3 +1107,6 @@
 
 ## 2018-03-15
 - Clean up the commented-out code that was left from debugging
+
+## 2018-03-15
+- Fix the test that was flaky due to reliance on system time
