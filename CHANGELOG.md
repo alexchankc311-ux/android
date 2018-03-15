@@ -1101,3 +1101,6 @@
 
 ## 2018-03-13
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2018-03-15
+- Clean up the TODO comments that were already addressed
