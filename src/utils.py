@@ -538,3 +538,5 @@
 # Correct the timestamp format to use ISO 8601 for consistency
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Update documentation to reflect the new API and usage examples

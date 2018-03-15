@@ -822,3 +822,6 @@
 
 ## 2018-03-13
 - Fix the ordering of middleware so auth runs before the handler
+
+## 2018-03-15
+- Fix issue where empty input was not validated before passing to the parser
