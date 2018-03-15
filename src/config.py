@@ -786,3 +786,5 @@
 # Improve error message when the required env var is not set
 
 # Implement proper backoff with jitter for the retry logic
+
+# Refactor the client to use async context manager for the session

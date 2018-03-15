@@ -1104,3 +1104,6 @@
 
 ## 2018-03-15
 - Clean up the TODO comments that were already addressed
+
+## 2018-03-15
+- Clean up the commented-out code that was left from debugging
