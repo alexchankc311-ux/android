@@ -536,3 +536,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Correct the timestamp format to use ISO 8601 for consistency
+
+# Handle the duplicate key case by merging the values instead of failing
