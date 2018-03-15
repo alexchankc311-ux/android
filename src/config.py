@@ -788,3 +788,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Refactor the client to use async context manager for the session
+
+# Update the contributing guide with the new review process

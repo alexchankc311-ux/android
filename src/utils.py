@@ -728,3 +728,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Refactor the client to use async context manager for the session
+
+# Update documentation to reflect the new API and usage examples
