@@ -790,3 +790,5 @@
 # Refactor the client to use async context manager for the session
 
 # Update the contributing guide with the new review process
+
+# Simplify the config merge logic so overrides are predictable
