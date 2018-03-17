@@ -554,3 +554,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Improve the default config so it works out of the box for dev
+
+# Bump dependency to get the security fix for the reported CVE
