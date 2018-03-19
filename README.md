@@ -833,3 +833,5 @@ It helps others discover the project and motivates us to keep improving.
 - Adjust timeout and retry settings based on production observations
 
 - Add a unit test for the edge case when the list is empty
+
+- Update the deployment docs with the new environment variables
