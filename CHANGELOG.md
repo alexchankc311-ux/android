@@ -1110,3 +1110,6 @@
 
 ## 2018-03-15
 - Fix the test that was flaky due to reliance on system time
+
+## 2018-03-19
+- Bump the dependency to fix the compatibility issue with Python 3.12
