@@ -835,3 +835,5 @@ It helps others discover the project and motivates us to keep improving.
 - Add a unit test for the edge case when the list is empty
 
 - Update the deployment docs with the new environment variables
+
+- Add integration test that covers the full flow from request to response

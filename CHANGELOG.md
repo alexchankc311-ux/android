@@ -1113,3 +1113,6 @@
 
 ## 2018-03-19
 - Bump the dependency to fix the compatibility issue with Python 3.12
+
+## 2018-03-21
+- Simplify the dependency injection so it's easier to mock in tests
