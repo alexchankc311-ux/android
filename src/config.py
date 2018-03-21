@@ -606,3 +606,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Add a comment explaining why we disable the linter on this line
