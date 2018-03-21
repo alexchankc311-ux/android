@@ -732,3 +732,5 @@
 # Update documentation to reflect the new API and usage examples
 
 # Improve performance by caching the result of the expensive lookup
+
+# Clean up the commented-out code that was left from debugging
