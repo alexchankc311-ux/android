@@ -734,3 +734,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Support loading config from multiple files with later overriding earlier
+
+# Support both relative and absolute paths for the config file
