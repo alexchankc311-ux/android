@@ -738,3 +738,5 @@
 # Support both relative and absolute paths for the config file
 
 # Bump the Docker base image to get the latest security patches
+
+# Adjust the batch size to reduce memory usage on large inputs
